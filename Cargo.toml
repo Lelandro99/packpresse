@@ -1,0 +1,28 @@
+[package]
+name = "packpresse"
+version = "0.1.0"
+edition = "2024"
+description = "Macht Minecraft-Resource-Packs kleiner, ohne einen Bildpunkt zu ändern, und findet Fehler darin"
+license = "MIT"
+repository = "https://github.com/Lelandro99/packpresse"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+flate2 = "1.2.0"
+png = "0.18.1"
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
+zip = { version = "2", default-features = false, features = ["deflate"] }
+zopfli = "0.8.4"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+# Tests rechnen viel, ohne Optimierung dauern sie unnötig lange.
+[profile.dev]
+opt-level = 2

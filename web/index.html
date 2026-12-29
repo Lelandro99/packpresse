@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Macht Minecraft-Resource-Packs kleiner, ohne einen Bildpunkt zu ändern, und findet Fehler darin. Läuft komplett im Browser.">
+<meta name="color-scheme" content="light dark">
+<title>Packpresse</title>
+<link rel="icon" href="symbol.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Packpresse</h1>
+    <p>Macht Minecraft-Resource-Packs kleiner, ohne einen Bildpunkt zu ändern, und findet Fehler darin.</p>
+  </header>
+
+  <section class="presse" id="presse" data-zustand="leer">
+    <div class="kolben" aria-hidden="true"><div class="stange"></div><div class="platte"></div></div>
+    <label class="ablage" for="datei">
+      <strong id="ablage-titel">Pack hier ablegen</strong>
+      <span id="ablage-text">oder klicken und die ZIP-Datei auswählen</span>
+      <progress id="fortschritt" max="100" value="0" hidden></progress>
+    </label>
+    <input type="file" id="datei" accept=".zip,application/zip">
+  </section>
+  <p class="privat">Das Pack bleibt auf deinem Gerät. Die Seite rechnet im Browser und lädt nichts hoch.</p>
+  <p class="meldung" id="meldung" role="alert" hidden></p>
+
+  <section id="ergebnis" aria-live="polite" hidden>
+    <h2 id="ergebnis-titel"></h2>
+    <div class="vergleich" aria-hidden="true"><div id="balken"></div></div>
+    <p id="vergleich-text"></p>
+    <ul class="downloads" id="downloads"></ul>
+    <div id="befunde"></div>
+  </section>
+
+  <section class="einstellungen">
+    <h2>Einstellungen</h2>
+    <fieldset>
+      <legend>Für welche Spielversionen?</legend>
+      <p class="hilfe" id="versionen-hilfe">Nichts ausgewählt: Das Pack behält seine Version. Jede Auswahl ergibt eine eigene ZIP-Datei.</p>
+      <div class="versionen" id="versionen"></div>
+    </fieldset>
+    <label class="schalter"><input type="checkbox" id="gruendlich"> <span><b>Gründlich pressen</b><br>Dauert gut zehnmal so lange und spart noch ein paar Prozent.</span></label>
+    <label class="schalter"><input type="checkbox" id="aufraeumen" checked> <span><b>Aufräumen</b><br>Lässt Systemdateien wie Thumbs.db und Arbeitsdateien von Malprogrammen weg.</span></label>
+    <button type="button" id="nochmal" hidden>Mit diesen Einstellungen neu pressen</button>
+  </section>
+
+  <section class="fragen">
+    <h2>Gut zu wissen</h2>
+    <details>
+      <summary>Wird mein Pack dabei schlechter?</summary>
+      <p>Nein. Jedes Bild wird nur besser gepackt, danach wieder ausgepackt und Punkt für Punkt mit dem Original verglichen. Ist etwas anders oder nicht kleiner, bleibt das Original drin.</p>
+    </details>
+    <details>
+      <summary>Was bedeutet eine Fassung für eine andere Version?</summary>
+      <p>Die Presse trägt das passende Packformat ein, damit Minecraft das Pack ohne Warnung lädt. Sie benennt keine Texturen um. Hat Mojang zwischen den Versionen Ordner oder Dateinamen geändert, steht das im Bericht.</p>
+    </details>
+    <details>
+      <summary>Welche Fehler werden gefunden?</summary>
+      <p>Beschädigte Bilder, falsche Bildformate, fehlende Texturen und Modelle, kaputte JSON-Dateien, falsche Animationen, unerlaubte Dateinamen und Packs, die in einem Unterordner stecken.</p>
+    </details>
+  </section>
+
+  <footer>
+    <a href="https://github.com/Lelandro99/packpresse">Quellcode auf GitHub</a>
+    <span>Kein offizielles Minecraft-Produkt, nicht von Mojang oder Microsoft.</span>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+:root {
+  --grund: #e9ecee;
+  --flaeche: #f8f9fa;
+  --tinte: #1c2529;
+  --leise: #55636a;
+  --linie: #c5cdd1;
+  --gruen: #2f7a35;
+  --gruen-hell: #d5ead3;
+  --auf-gruen: #ffffff;
+  --holz: #b98e55;
+  --holz-dunkel: #8a6638;
+  --eisen: #9aa3a8;
+  --rot: #b3261e;
+  --gelb: #8a5a00;
+  --blau: #2b5f8a;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --grund: #14191c;
+    --flaeche: #1e2529;
+    --tinte: #e6ebed;
+    --leise: #a0adb3;
+    --linie: #38444a;
+    --gruen: #7cc777;
+    --gruen-hell: #24402a;
+    --auf-gruen: #0e1a10;
+    --eisen: #6d777d;
+    --rot: #ff8a80;
+    --gelb: #f0b95a;
+    --blau: #8fc1ea;
+  }
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  background: var(--grund);
+  color: var(--tinte);
+  font: 17px/1.55 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
+h1 { font-size: clamp(2.3rem, 8vw, 3.5rem); line-height: 1; letter-spacing: -0.035em; font-weight: 800; margin: 0 0 .6rem; }
+h2 { font-size: 1.35rem; line-height: 1.25; letter-spacing: -0.01em; margin: 0 0 .8rem; }
+header p { margin: 0 0 1.75rem; font-size: 1.15rem; max-width: 34rem; color: var(--leise); text-wrap: pretty; }
+section { margin-top: 2.5rem; }
+a { color: var(--gruen); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--gruen); outline-offset: 3px; }
+
+/* Die Presse: Der Kolben fährt mit dem Fortschritt herunter. */
+.presse { position: relative; margin-top: 0; --weg: 0; }
+.kolben { position: absolute; inset: 0 0 auto; pointer-events: none; z-index: 1; }
+.stange {
+  width: 2.25rem; height: calc(.75rem + var(--weg) * 2.75rem); margin: 0 auto;
+  background: linear-gradient(90deg, var(--eisen) 70%, color-mix(in srgb, var(--eisen), #000 25%) 70%);
+}
+.platte { height: 1.1rem; background: var(--holz); border-bottom: .3rem solid var(--holz-dunkel); margin: 0 .75rem; }
+.stange, .platte { transition: height .25s ease-out; }
+.ablage {
+  display: grid; justify-items: center; align-content: center; gap: .2rem;
+  min-height: 14rem; padding: 5rem 1.25rem 1.5rem; text-align: center; cursor: pointer;
+  background: var(--flaeche); border: 2px solid var(--linie); border-bottom: .75rem solid var(--eisen);
+}
+.ablage strong { font-size: 1.45rem; line-height: 1.25; overflow-wrap: anywhere; }
+.ablage span { color: var(--leise); }
+.presse[data-zustand="drueber"] .ablage, .ablage:hover { border-color: var(--gruen); }
+.presse[data-zustand="drueber"] .ablage { background: var(--gruen-hell); }
+.presse[data-zustand="arbeitet"] .ablage { cursor: progress; }
+.presse input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.presse:has(input:focus-visible) .ablage { outline: 3px solid var(--gruen); outline-offset: 3px; }
+progress { width: min(20rem, 100%); height: .6rem; margin-top: .75rem; accent-color: var(--gruen); }
+.privat { margin: .8rem 0 0; color: var(--leise); font-size: .95rem; }
+.meldung { margin: 1rem 0 0; padding: .8rem 1rem; background: var(--flaeche); border: 2px solid var(--rot); }
+
+.vergleich { height: 1.5rem; background: var(--linie); }
+.vergleich div { height: 100%; width: 100%; background: var(--gruen); transition: width .6s cubic-bezier(.2, .8, .2, 1); }
+#vergleich-text { margin: .6rem 0 1.25rem; color: var(--leise); }
+
+.downloads { list-style: none; margin: 0 0 2rem; padding: 0; display: grid; gap: .5rem; }
+.downloads a, button {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem 1rem; width: 100%;
+  padding: .8rem 1.1rem; border: 0; background: var(--gruen); color: var(--auf-gruen);
+  font: inherit; font-weight: 650; text-decoration: none; cursor: pointer; overflow-wrap: anywhere;
+}
+.downloads a:hover, button:hover { filter: brightness(1.1); }
+.downloads span { font-weight: 400; font-variant-numeric: tabular-nums; }
+button { justify-content: center; margin-top: 1.25rem; }
+button:disabled { opacity: .5; cursor: progress; }
+
+.gruppe { margin-top: 1rem; }
+.gruppe summary { color: var(--farbe); }
+.gruppe[data-schwere="fehler"] { --farbe: var(--rot); }
+.gruppe[data-schwere="warnung"] { --farbe: var(--gelb); }
+.gruppe[data-schwere="hinweis"] { --farbe: var(--blau); }
+.gruppe ul { margin: .5rem 0 0; padding: 0; list-style: none; max-height: 32rem; overflow: auto; background: var(--flaeche); border: 1px solid var(--linie); }
+.gruppe li { padding: .6rem .9rem; border-top: 1px solid var(--linie); }
+.gruppe li:first-child { border-top: 0; }
+.gruppe code { display: block; font: .85rem/1.45 Consolas, ui-monospace, monospace; color: var(--leise); overflow-wrap: anywhere; }
+
+fieldset { border: 0; margin: 0 0 1rem; padding: 0; }
+legend { font-weight: 650; padding: 0; }
+.hilfe { margin: .15rem 0 .8rem; color: var(--leise); font-size: .95rem; }
+.versionen { display: flex; flex-wrap: wrap; gap: .4rem; }
+.versionen label {
+  position: relative; padding: .3rem .7rem; background: var(--flaeche); border: 1px solid var(--linie);
+  font-size: .95rem; font-variant-numeric: tabular-nums; cursor: pointer; white-space: nowrap;
+}
+.versionen label:hover { border-color: var(--gruen); }
+.versionen label:has(:checked) { background: var(--gruen); border-color: var(--gruen); color: var(--auf-gruen); }
+.versionen label:has(:focus-visible) { outline: 3px solid var(--gruen); outline-offset: 2px; }
+.versionen input { position: absolute; opacity: 0; inset: 0; cursor: pointer; margin: 0; }
+.schalter { display: grid; grid-template-columns: auto 1fr; gap: .75rem; padding: .6rem 0; cursor: pointer; }
+.schalter input { width: 1.2rem; height: 1.2rem; margin: .2rem 0 0; accent-color: var(--gruen); }
+.schalter span { color: var(--leise); }
+.schalter b { color: var(--tinte); font-weight: 650; }
+
+summary { cursor: pointer; font-weight: 650; padding: .35rem 0; }
+.fragen details { border-top: 1px solid var(--linie); padding: .4rem 0; }
+.fragen p { margin: .2rem 0 .7rem; color: var(--leise); max-width: 38rem; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--linie); display: flex; flex-wrap: wrap; gap: .3rem 1.5rem; font-size: .9rem; color: var(--leise); }
+
+@media (prefers-reduced-motion: reduce) {
+  .stange, .platte, .vergleich div { transition: none; }
+}
