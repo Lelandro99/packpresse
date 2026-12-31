@@ -1,10 +1,10 @@
 [package]
-name = "packpresse"
+name = "texturepack-transformer"
 version = "0.2.0"
 edition = "2024"
 description = "Wandelt Minecraft-Resource-Packs in andere Spielversionen um, macht sie kleiner und findet Fehler darin"
 license = "MIT"
-repository = "https://github.com/Lelandro99/packpresse"
+repository = "https://github.com/Lelandro99/texturepack-transformer"
 
 [lib]
 crate-type = ["cdylib", "rlib"]

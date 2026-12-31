@@ -155,17 +155,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "packpresse"
-version = "0.2.0"
-dependencies = [
- "flate2",
- "png",
- "serde_json",
- "zip",
- "zopfli",
-]
-
-[[package]]
 name = "png"
 version = "0.18.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -265,6 +254,17 @@ dependencies = [
  "proc-macro2",
  "quote",
  "unicode-ident",
+]
+
+[[package]]
+name = "texturepack-transformer"
+version = "0.2.0"
+dependencies = [
+ "flate2",
+ "png",
+ "serde_json",
+ "zip",
+ "zopfli",
 ]
 
 [[package]]

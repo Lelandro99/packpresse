@@ -639,7 +639,7 @@ fn einlesen(zip: &[u8], opt: &Optionen, b: &mut Bericht) -> Result<Eingelesen, S
             Schwere::Warnung,
             "pack.mcmeta",
             format!(
-                "Packformat {von} ist neuer als alles, was die Packpresse kennt. Sie behandelt das Pack wie eines für {}",
+                "Packformat {von} ist neuer als alles, was der Texturepack Transformer kennt. Er behandelt das Pack wie eines für {}",
                 versionen::label(VERSIONEN.len() - 1)
             ),
         ));

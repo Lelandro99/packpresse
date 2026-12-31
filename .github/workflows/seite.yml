@@ -21,7 +21,7 @@ jobs:
       - run: rustup toolchain install stable --profile minimal --target wasm32-unknown-unknown && rustup default stable
       - run: cargo test --locked
       - run: cargo build --locked --release --lib --target wasm32-unknown-unknown
-      - run: cp target/wasm32-unknown-unknown/release/packpresse.wasm web/
+      - run: cp target/wasm32-unknown-unknown/release/texturepack_transformer.wasm web/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: web

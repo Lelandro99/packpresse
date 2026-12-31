@@ -1,7 +1,7 @@
 'use strict';
 // Rechnet im Hintergrund, damit die Seite bedienbar bleibt.
 
-const modul = WebAssembly.compileStreaming(fetch('packpresse.wasm'));
+const modul = WebAssembly.compileStreaming(fetch('texturepack_transformer.wasm'));
 
 async function presse() {
   let zuletzt = -1;

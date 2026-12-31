@@ -1,17 +1,17 @@
-use packpresse::paket::{Optionen, original_lesen, pressen};
-use packpresse::umwandeln::{Umbau, kurzliste};
-use packpresse::versionen;
 use std::collections::{BTreeMap, HashMap};
 use std::io::Write;
 use std::path::PathBuf;
 use std::process::ExitCode;
+use texturepack_transformer::paket::{Optionen, original_lesen, pressen};
+use texturepack_transformer::umwandeln::{Umbau, kurzliste};
+use texturepack_transformer::versionen;
 
 const HILFE: &str = "\
-Packpresse bringt Minecraft-Resource-Packs in andere Spielversionen, macht sie kleiner
+Texturepack Transformer bringt Minecraft-Resource-Packs in andere Spielversionen, macht sie kleiner
 und prüft sie.
 
 Aufruf:
-  packpresse <pack.zip> [Optionen]
+  texturepack-transformer <pack.zip> [Optionen]
 
 Optionen:
   --ziel <Versionen>   Umwandeln für diese Spielversionen, z. B. 1.8.9,1.21.4,26.4 oder alle

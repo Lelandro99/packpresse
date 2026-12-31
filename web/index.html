@@ -3,23 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="description" content="Wandelt Minecraft-Resource-Packs in andere Spielversionen um, von 1.6.1 bis 26.4.1, in beide Richtungen. Läuft komplett im Browser.">
 <meta name="color-scheme" content="light dark">
-<title>Packpresse: Texture Packs für jede Minecraft-Version</title>
+<title>Texturepack Transformer: Texture Packs für jede Minecraft-Version</title>
 <link rel="icon" href="symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <header>
-    <h1>Packpresse</h1>
-    <p>Bringt Texture Packs in jede andere Minecraft-Version, von 1.6.1 bis 26.4.1 und auch zurück. Nebenbei werden sie kleiner.</p>
-  </header>
+<header class="leiste">
+  <div class="innen">
+    <a class="marke" href="./"><img src="symbol.svg" width="28" height="28" alt="">Texturepack Transformer</a>
+    <nav aria-label="Seite"><a href="#fragen">Gut zu wissen</a><a href="https://github.com/Lelandro99/texturepack-transformer">Quellcode</a></nav>
+  </div>
+</header>
+<main class="innen">
+  <div class="einstieg">
+    <h1>Texture Packs für jede Minecraft-Version</h1>
+    <p>Der Texturepack Transformer wandelt dein Pack um, von 1.6.1 bis 26.4.1 und auch zurück. Nebenbei wird es kleiner.</p>
+  </div>
 
+  <div class="werk">
+  <div class="spalte">
   <section class="presse" id="presse" data-zustand="leer">
-    <div class="kolben" aria-hidden="true"><div class="stange"></div><div class="platte"></div></div>
     <label class="ablage" for="datei">
+      <svg class="zeichen" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 31V9M15.5 17.5 24 9l8.5 8.5M8 30v7a3 3 0 0 0 3 3h26a3 3 0 0 0 3-3v-7"/></svg>
       <span class="vorschau" id="vorschau" aria-hidden="true" hidden></span>
       <strong id="ablage-titel">Pack hier ablegen</strong>
       <span id="ablage-text">oder klicken und die ZIP-Datei auswählen</span>
@@ -38,6 +46,7 @@
     <button type="button" class="zweitrangig" id="alle-laden" hidden>Alle herunterladen</button>
     <div id="befunde"></div>
   </section>
+  </div>
 
   <section class="einstellungen">
     <fieldset>
@@ -65,9 +74,11 @@
       <label class="schalter"><input type="checkbox" id="aufraeumen" checked> <span><b>Aufräumen</b><br>Lässt weg, was die gewählte Version nicht kennt, dazu Systemdateien wie Thumbs.db und Arbeitsdateien von Malprogrammen.</span></label>
     </details>
   </section>
+  </div>
 
-  <section class="fragen">
+  <section class="fragen" id="fragen">
     <h2>Gut zu wissen</h2>
+    <div>
     <details>
       <summary>Was passiert beim Umwandeln?</summary>
       <p>Mojang hat in fast jeder Version etwas umgebaut: Dateien heißen anders, große Sammelbilder wurden in Einzelteile zerlegt, Truhen und Oberflächen neu angeordnet. Die Presse geht jeden dieser Schritte nach, vorwärts oder rückwärts, und passt Texturen, Modelle, Blockzustände und Animationen an.</p>
@@ -84,13 +95,15 @@
       <summary>Welche Fehler werden gefunden?</summary>
       <p>Beschädigte Bilder, falsche Bildformate, fehlende Texturen und Modelle, kaputte JSON-Dateien, falsche Animationen, unerlaubte Dateinamen und Packs, die in einem Unterordner stecken.</p>
     </details>
+    </div>
   </section>
-
-  <footer>
-    <a href="https://github.com/Lelandro99/packpresse">Quellcode auf GitHub</a>
-    <span>Kein offizielles Minecraft-Produkt, nicht von Mojang oder Microsoft.</span>
-  </footer>
 </main>
+<footer>
+  <div class="innen">
+    <span>Kein offizielles Minecraft-Produkt, nicht von Mojang oder Microsoft.</span>
+    <a href="https://github.com/Lelandro99/texturepack-transformer">Quellcode auf GitHub</a>
+  </div>
+</footer>
 <script src="app.js"></script>
 </body>
 </html>

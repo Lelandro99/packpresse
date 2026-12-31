@@ -1,4 +1,4 @@
 /target
-/web/packpresse.wasm
+/web/texturepack_transformer.wasm
 *.zip
 __pycache__/

@@ -1,12 +1,12 @@
-# Packpresse
+# Texturepack Transformer
 
 Bringt Minecraft-Texture-Packs in jede andere Spielversion, von 1.6.1 bis 26.4.1 und auch zurück. Nebenbei werden sie kleiner, ohne dass sich ein Bildpunkt ändert.
 
-**[Im Browser öffnen](https://lelandro99.github.io/packpresse/)** – keine Installation, das Pack bleibt auf deinem Gerät.
+**[Im Browser öffnen](https://lelandro99.github.io/texturepack-transformer/)** – keine Installation, das Pack bleibt auf deinem Gerät.
 
-![Ein Pack für 1.8.9, umgewandelt für drei neuere Versionen](bilder/packpresse.png)
+![Ein Pack für 1.8.9, umgewandelt für drei neuere Versionen](bilder/texturepack-transformer.png)
 
-*English: Packpresse converts Minecraft Java resource packs between all game versions from 1.6.1 to 26.4.1, forwards and backwards. It renames and re-cuts textures, rewrites models, block states and item definitions, losslessly shrinks every image and reports common mistakes. It runs entirely in your browser; nothing is uploaded. The interface is German.*
+*English: Texturepack Transformer converts Minecraft Java resource packs between all game versions from 1.6.1 to 26.4.1, forwards and backwards. It renames and re-cuts textures, rewrites models, block states and item definitions, losslessly shrinks every image and reports common mistakes. It runs entirely in your browser; nothing is uploaded. The interface is German.*
 
 ## Was es macht
 
@@ -33,7 +33,7 @@ Bringt Minecraft-Texture-Packs in jede andere Spielversion, von 1.6.1 bis 26.4.1
 - Rundreise von 1.8.9 nach 26.4 und zurück: Von 1043 Texturen kommen 762 wieder an, 744 davon Bild für Bild gleich. Die 18 anderen baut das Spiel inzwischen anders auf, etwa Wasser, Karte und Schriftzug. Von den 281 fehlenden sind 222 alte Schriftseiten, der Rest gehört zu umgebauten Modellen oder zu Bildern, die neue Versionen nicht mehr kennen.
 - Ein 32x-Pack von 26.4 nach 1.21.4: Von 1956 Bildern stimmen 1955 mit dem Ausgangspack überein, eins wurde neu zusammengesetzt. Verglichen hat ein zweites, unabhängiges Programm (Pillow).
 
-Verglichen wurde mit den Dateien des Spiels. Im laufenden Spiel ist nicht jede Kombination ausprobiert. Sieht etwas falsch aus, hilft ein [Issue](https://github.com/Lelandro99/packpresse/issues) mit Pack und Zielversion.
+Verglichen wurde mit den Dateien des Spiels. Im laufenden Spiel ist nicht jede Kombination ausprobiert. Sieht etwas falsch aus, hilft ein [Issue](https://github.com/Lelandro99/texturepack-transformer/issues) mit Pack und Zielversion.
 
 Größe und Dauer bei zwei eigenen 32x-Packs, die vorher schon mit höchster Stufe gepackt waren:
 
@@ -47,11 +47,11 @@ Größe und Dauer bei zwei eigenen 32x-Packs, die vorher schon mit höchster Stu
 ## Auf der Kommandozeile
 
 ```
-cargo install --git https://github.com/Lelandro99/packpresse
-packpresse MeinPack.zip --ziel 1.8.9,1.21.4
+cargo install --git https://github.com/Lelandro99/texturepack-transformer
+texturepack-transformer MeinPack.zip --ziel 1.8.9,1.21.4
 ```
 
-Das ergibt `MeinPack_1.6.1-1.8.9.zip` und `MeinPack_1.21.4.zip`. Das Original wird nie überschrieben. Mit `--ziel alle` entstehen alle Versionen, `packpresse --hilfe` zeigt den Rest.
+Das ergibt `MeinPack_1.6.1-1.8.9.zip` und `MeinPack_1.21.4.zip`. Das Original wird nie überschrieben. Mit `--ziel alle` entstehen alle Versionen, `texturepack-transformer --hilfe` zeigt den Rest.
 
 ## Wie es gebaut ist
 
@@ -75,7 +75,7 @@ Selbst bauen:
 cargo test
 rustup target add wasm32-unknown-unknown
 cargo build --release --lib --target wasm32-unknown-unknown
-cp target/wasm32-unknown-unknown/release/packpresse.wasm web/
+cp target/wasm32-unknown-unknown/release/texturepack_transformer.wasm web/
 python -m http.server --directory web
 ```
 

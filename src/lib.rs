@@ -1,4 +1,4 @@
-//! Packpresse: bringt Minecraft-Resource-Packs in andere Spielversionen, macht sie kleiner
+//! Texturepack Transformer: bringt Minecraft-Resource-Packs in andere Spielversionen, macht sie kleiner
 //! und findet Fehler darin. Läuft als Programm und im Browser.
 
 pub mod bild;
