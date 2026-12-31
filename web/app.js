@@ -48,9 +48,10 @@ const name = (stufe) => versionen.find((v) => v.stufe === stufe)?.label ?? '';
 /** Hält Knopf, Auswahl und Texte auf dem Stand der Einstellungen. */
 function auffrischen() {
   const ziele = gewaehlt();
-  $('los').disabled = !datei || arbeitet;
+  $('los').disabled = !datei || arbeitet || !versionen.length;
   if (arbeitet) $('los').textContent = 'Arbeitet …';
   else if (!datei) $('los').textContent = 'Zuerst ein Pack ablegen';
+  else if (!versionen.length) $('los').textContent = 'Lädt noch …';
   else if (!ziele.length) $('los').textContent = 'Nur verkleinern';
   else if (ziele.length === 1) $('los').textContent = `Für ${name(ziele[0])} umwandeln`;
   else $('los').textContent = `In ${ziele.length} Versionen umwandeln`;
