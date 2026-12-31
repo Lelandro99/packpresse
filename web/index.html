@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
-<meta name="description" content="Macht Minecraft-Resource-Packs kleiner, ohne einen Bildpunkt zu ändern, und findet Fehler darin. Läuft komplett im Browser.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Wandelt Minecraft-Resource-Packs in andere Spielversionen um, von 1.6.1 bis 26.4.1, in beide Richtungen. Läuft komplett im Browser.">
 <meta name="color-scheme" content="light dark">
-<title>Packpresse</title>
+<title>Packpresse: Texture Packs für jede Minecraft-Version</title>
 <link rel="icon" href="symbol.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -14,12 +14,13 @@
 <main>
   <header>
     <h1>Packpresse</h1>
-    <p>Macht Minecraft-Resource-Packs kleiner, ohne einen Bildpunkt zu ändern, und findet Fehler darin.</p>
+    <p>Bringt Texture Packs in jede andere Minecraft-Version, von 1.6.1 bis 26.4.1 und auch zurück. Nebenbei werden sie kleiner.</p>
   </header>
 
   <section class="presse" id="presse" data-zustand="leer">
     <div class="kolben" aria-hidden="true"><div class="stange"></div><div class="platte"></div></div>
     <label class="ablage" for="datei">
+      <span class="vorschau" id="vorschau" aria-hidden="true" hidden></span>
       <strong id="ablage-titel">Pack hier ablegen</strong>
       <span id="ablage-text">oder klicken und die ZIP-Datei auswählen</span>
       <progress id="fortschritt" max="100" value="0" hidden></progress>
@@ -31,33 +32,53 @@
 
   <section id="ergebnis" aria-live="polite" hidden>
     <h2 id="ergebnis-titel"></h2>
-    <div class="vergleich" aria-hidden="true"><div id="balken"></div></div>
+    <div class="vergleich" id="vergleich" aria-hidden="true"><div id="balken"></div></div>
     <p id="vergleich-text"></p>
     <ul class="downloads" id="downloads"></ul>
+    <button type="button" class="zweitrangig" id="alle-laden" hidden>Alle herunterladen</button>
     <div id="befunde"></div>
   </section>
 
   <section class="einstellungen">
-    <h2>Einstellungen</h2>
     <fieldset>
-      <legend>Für welche Spielversionen?</legend>
-      <p class="hilfe" id="versionen-hilfe">Nichts ausgewählt: Das Pack behält seine Version. Jede Auswahl ergibt eine eigene ZIP-Datei.</p>
+      <legend>In welche Versionen?</legend>
+      <p class="hilfe">Jede Auswahl ergibt eine eigene ZIP-Datei. Ohne Auswahl wird das Pack nur verkleinert.
+        <button type="button" class="klein" id="alle">Alle auswählen</button></p>
       <div class="versionen" id="versionen"></div>
     </fieldset>
-    <label class="schalter"><input type="checkbox" id="gruendlich"> <span><b>Gründlich pressen</b><br>Dauert gut zehnmal so lange und spart noch ein paar Prozent.</span></label>
-    <label class="schalter"><input type="checkbox" id="aufraeumen" checked> <span><b>Aufräumen</b><br>Lässt Systemdateien wie Thumbs.db und Arbeitsdateien von Malprogrammen weg.</span></label>
-    <button type="button" id="nochmal" hidden>Mit diesen Einstellungen neu pressen</button>
+
+    <button type="button" id="los" disabled>Zuerst ein Pack ablegen</button>
+
+    <details class="mehr" id="original-kasten">
+      <summary>Fehlende Teile aus dem Spiel ergänzen</summary>
+      <p>Alte Versionen legen viele Symbole in ein gemeinsames Bild. Hat dein Pack nur einen Teil davon, bleibt dieses Bild sonst weg und das Spiel zeigt sein eigenes. Mit der Spieldatei der Zielversion füllt die Presse die Lücken auf.</p>
+      <p>Du findest sie unter <code>.minecraft/versions/1.8.9/1.8.9.jar</code>, je nach Version. Auch sie bleibt auf deinem Gerät. Gib ein so ergänztes Pack nicht weiter, denn die ergänzten Teile gehören Mojang.</p>
+      <label class="auswahl">Spieldatei auswählen <input type="file" id="original" accept=".jar" multiple></label>
+      <ul class="originale" id="originale"></ul>
+    </details>
+
+    <details class="mehr">
+      <summary>Weitere Einstellungen</summary>
+      <label class="zeile">Das Pack ist gebaut für
+        <select id="quelle"><option value="">selbst erkennen</option></select></label>
+      <label class="schalter"><input type="checkbox" id="gruendlich"> <span><b>Gründlich pressen</b><br>Dauert gut zehnmal so lange und spart noch ein paar Prozent.</span></label>
+      <label class="schalter"><input type="checkbox" id="aufraeumen" checked> <span><b>Aufräumen</b><br>Lässt weg, was die gewählte Version nicht kennt, dazu Systemdateien wie Thumbs.db und Arbeitsdateien von Malprogrammen.</span></label>
+    </details>
   </section>
 
   <section class="fragen">
     <h2>Gut zu wissen</h2>
     <details>
-      <summary>Wird mein Pack dabei schlechter?</summary>
-      <p>Nein. Jedes Bild wird nur besser gepackt, danach wieder ausgepackt und Punkt für Punkt mit dem Original verglichen. Ist etwas anders oder nicht kleiner, bleibt das Original drin.</p>
+      <summary>Was passiert beim Umwandeln?</summary>
+      <p>Mojang hat in fast jeder Version etwas umgebaut: Dateien heißen anders, große Sammelbilder wurden in Einzelteile zerlegt, Truhen und Oberflächen neu angeordnet. Die Presse geht jeden dieser Schritte nach, vorwärts oder rückwärts, und passt Texturen, Modelle, Blockzustände und Animationen an.</p>
     </details>
     <details>
-      <summary>Was bedeutet eine Fassung für eine andere Version?</summary>
-      <p>Die Presse trägt das passende Packformat ein, damit Minecraft das Pack ohne Warnung lädt. Sie benennt keine Texturen um. Hat Mojang zwischen den Versionen Ordner oder Dateinamen geändert, steht das im Bericht.</p>
+      <summary>Werden die Texturen dabei schlechter?</summary>
+      <p>Nein. Auflösung und Farben bleiben, wie sie sind. Bilder, die nur umziehen, werden danach Punkt für Punkt mit dem Original verglichen. Zusammengesetzte Bilder richten sich nach dem größten Teil, damit nichts verkleinert wird.</p>
+    </details>
+    <details>
+      <summary>Was kann es nicht?</summary>
+      <p>Für Blöcke, die es in der alten Version noch nicht gab, kann die Presse keine Texturen erfinden. Dort zeigt das Spiel sein normales Aussehen. Hat Mojang das Modell eines Tieres neu gebaut, etwa bei Pferden, Dorfbewohnern oder Hasen, passt die alte Textur nicht mehr. Sie fällt weg und steht im Bericht. Shader sind fest an ihre Version gebunden und fallen weg, wenn die Zielversion andere benutzt. Übersetzungen und eigene Schriften schaffen es nicht über die Grenze zwischen 1.12 und 1.13. Packs für die Bedrock-Ausgabe und Texture Packs von vor 1.6 gehen nicht.</p>
     </details>
     <details>
       <summary>Welche Fehler werden gefunden?</summary>

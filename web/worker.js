@@ -39,7 +39,26 @@ onmessage = async ({ data }) => {
       postMessage({ typ: 'versionen', liste: alsJson(p.heraus(0)) });
       return;
     }
-    p.hinein(new Uint8Array(await data.datei.arrayBuffer()));
+    const lesen = async (datei) => p.hinein(new Uint8Array(await datei.arrayBuffer()));
+    if (data.typ === 'ansehen') {
+      await lesen(data.datei);
+      const anzahl = p.rufen.pp_ansehen();
+      const bilder = [];
+      for (let n = 1; n < anzahl; n++) bilder.push(p.heraus(n));
+      postMessage({ typ: 'angesehen', datei: data.datei, pack: alsJson(p.heraus(0)), bilder });
+      return;
+    }
+    if (data.typ === 'original') {
+      await lesen(data.datei);
+      p.rufen.pp_original();
+      postMessage({ typ: 'original', datei: data.datei, spiel: alsJson(p.heraus(0)) });
+      return;
+    }
+    for (const jar of data.originale) {
+      await lesen(jar);
+      p.rufen.pp_original();
+    }
+    await lesen(data.datei);
     p.hinein(new TextEncoder().encode(JSON.stringify(data.einstellungen)));
     const anzahl = p.rufen.pp_pressen();
     const bericht = alsJson(p.heraus(0));
@@ -48,9 +67,13 @@ onmessage = async ({ data }) => {
     postMessage({ typ: 'fertig', bericht, packs }, packs);
   } catch (fehler) {
     console.error(fehler);
+    if (data.typ === 'original') {
+      postMessage({ typ: 'original', datei: data.datei, spiel: { fehler: 'Die Spieldatei ist nicht lesbar.' } });
+      return;
+    }
     const text = data.typ === 'versionen'
       ? 'Die Presse konnte nicht geladen werden. Lade die Seite neu, oder nimm einen aktuellen Browser.'
-      : 'Beim Pressen ist etwas schiefgegangen. Vielleicht ist das Pack zu groß für den Speicher des Browsers.';
+      : 'Dabei ist etwas schiefgegangen. Vielleicht ist das Pack zu groß für den Speicher des Browsers. Weniger Versionen auf einmal helfen dann.';
     postMessage({ typ: 'fertig', bericht: { fehler: text }, packs: [] });
   }
 };

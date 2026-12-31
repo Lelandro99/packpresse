@@ -1,3 +1,4 @@
 /target
 /web/packpresse.wasm
 *.zip
+__pycache__/

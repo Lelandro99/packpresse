@@ -1,17 +1,23 @@
-use packpresse::paket::{Optionen, pressen};
+use packpresse::paket::{Optionen, original_lesen, pressen};
+use packpresse::umwandeln::{Umbau, kurzliste};
 use packpresse::versionen;
+use std::collections::{BTreeMap, HashMap};
 use std::io::Write;
 use std::path::PathBuf;
 use std::process::ExitCode;
 
 const HILFE: &str = "\
-Packpresse macht Minecraft-Resource-Packs kleiner und prüft sie.
+Packpresse bringt Minecraft-Resource-Packs in andere Spielversionen, macht sie kleiner
+und prüft sie.
 
 Aufruf:
   packpresse <pack.zip> [Optionen]
 
 Optionen:
-  --ziel <Versionen>   Fassungen für diese Spielversionen, z. B. 1.8.9,1.21.4,26.4
+  --ziel <Versionen>   Umwandeln für diese Spielversionen, z. B. 1.8.9,1.21.4,26.4 oder alle
+  --quelle <Version>   Für welche Version das Pack gebaut ist (sonst selbst erkannt)
+  --original <Jar>     Spieldatei einer Zielversion. Aus ihr kommen Teile, die dem Pack fehlen.
+                       Mehrfach möglich, liegt unter .minecraft/versions/<Version>/<Version>.jar
   --ordner <Pfad>      Wohin die neuen Dateien kommen (sonst neben das Original)
   --gruendlich         Langsamer, dafür noch etwas kleiner
   --alles-behalten     Auch Systemdateien und Arbeitsdateien im Pack lassen
@@ -24,12 +30,16 @@ struct Aufruf {
     pack: PathBuf,
     ordner: Option<PathBuf>,
     nur_pruefen: bool,
+    originale: Vec<PathBuf>,
     optionen: Optionen,
 }
 
 fn einlesen(mut teile: impl Iterator<Item = String>) -> Result<Option<Aufruf>, String> {
-    let (mut pack, mut ordner, mut nur_pruefen, mut optionen) =
-        (None, None, false, Optionen::default());
+    let (mut pack, mut ordner, mut nur_pruefen) = (None, None, false);
+    let (mut originale, mut optionen) = (Vec::new(), Optionen::default());
+    let stufe = |name: &str| {
+        versionen::stufe_zu(name.trim()).ok_or(format!("Die Version „{name}“ kenne ich nicht."))
+    };
     while let Some(t) = teile.next() {
         match t.as_str() {
             "--hilfe" | "--help" | "-h" => return Ok(None),
@@ -42,16 +52,22 @@ fn einlesen(mut teile: impl Iterator<Item = String>) -> Result<Option<Aufruf>, S
                 ))
             }
             "--ziel" => {
-                for name in teile
-                    .next()
-                    .ok_or("Nach --ziel fehlen die Versionen.")?
-                    .split(',')
-                {
-                    let f = versionen::format_zu(name.trim())
-                        .ok_or(format!("Die Version „{name}“ kenne ich nicht."))?;
-                    optionen.ziele.push(f);
+                let namen = teile.next().ok_or("Nach --ziel fehlen die Versionen.")?;
+                if namen == "alle" {
+                    optionen.ziele = (0..versionen::VERSIONEN.len()).collect();
+                    continue;
+                }
+                for name in namen.split(',') {
+                    optionen.ziele.push(stufe(name)?);
                 }
             }
+            "--quelle" => {
+                let name = teile.next().ok_or("Nach --quelle fehlt die Version.")?;
+                optionen.quelle = Some(stufe(&name)?);
+            }
+            "--original" => originale.push(PathBuf::from(
+                teile.next().ok_or("Nach --original fehlt der Pfad.")?,
+            )),
             t if t.starts_with("--") => return Err(format!("Unbekannte Option: {t}")),
             _ if pack.is_none() => pack = Some(PathBuf::from(t)),
             _ => return Err("Bitte nur ein Pack auf einmal angeben.".into()),
@@ -61,6 +77,7 @@ fn einlesen(mut teile: impl Iterator<Item = String>) -> Result<Option<Aufruf>, S
         pack,
         ordner,
         nur_pruefen,
+        originale,
         optionen,
     }))
 }
@@ -69,10 +86,45 @@ fn kb(bytes: usize) -> String {
     format!("{} KB", bytes.div_ceil(1024))
 }
 
+fn umbau_zeigen(u: &Umbau) {
+    println!(
+        "         {} umbenannt, {} angepasst, {} geteilt oder zusammengesetzt, {} neu gezeichnet",
+        u.umbenannt, u.angepasst, u.geschnitten, u.gezeichnet
+    );
+    if u.ergaenzt > 0 {
+        println!("         {} Bilder aus der Spieldatei ergänzt", u.ergaenzt);
+    }
+    if u.ohne_gegenstueck > 0 {
+        println!(
+            "         {} Dateien weggelassen, weil es sie in dieser Version nicht gibt",
+            u.ohne_gegenstueck
+        );
+    }
+    for text in u.luecken_text() {
+        println!("         weggelassen: {text}. Mit --original geht es");
+    }
+    let mut gruende: BTreeMap<&str, Vec<&str>> = BTreeMap::new();
+    for (datei, grund) in &u.weg {
+        gruende.entry(grund).or_default().push(datei);
+    }
+    for (grund, dateien) in gruende {
+        println!("         Weggelassen, {grund}: {}", kurzliste(&dateien));
+    }
+    for h in &u.hinweise {
+        println!("         {h}");
+    }
+}
+
 fn arbeiten(a: &Aufruf) -> Result<(), String> {
     let zip = std::fs::read(&a.pack).map_err(|f| format!("{}: {f}", a.pack.display()))?;
+    let mut originale = HashMap::new();
+    for p in &a.originale {
+        let jar = std::fs::read(p).map_err(|f| format!("{}: {f}", p.display()))?;
+        let (stufe, bilder) = original_lesen(&jar)?;
+        originale.insert(stufe, bilder);
+    }
     let mut zuletzt = usize::MAX;
-    let e = pressen(&zip, &a.optionen, |fertig, gesamt| {
+    let e = pressen(&zip, &a.optionen, &originale, |fertig, gesamt| {
         let prozent = (fertig * 100).checked_div(gesamt).unwrap_or(100);
         if prozent != zuletzt {
             zuletzt = prozent;
@@ -122,13 +174,16 @@ fn arbeiten(a: &Aufruf) -> Result<(), String> {
         .map(|s| s.to_string_lossy().into_owned())
         .unwrap_or_else(|| "pack".into());
     for aus in &e.ausgaben {
-        let zusatz = match (a.optionen.ziele.is_empty(), aus.format) {
+        let zusatz = match (a.optionen.ziele.is_empty(), aus.stufe) {
             (false, Some(f)) => format!("_{}", versionen::label(f).replace(" – ", "-")),
-            _ => String::new(),
+            _ => "_gepresst".into(),
         };
-        let ziel = ordner.join(format!("{stamm}_gepresst{zusatz}.zip"));
+        let ziel = ordner.join(format!("{stamm}{zusatz}.zip"));
         std::fs::write(&ziel, &aus.zip).map_err(|f| format!("{}: {f}", ziel.display()))?;
         println!("Fertig:  {} ({})", ziel.display(), kb(aus.zip.len()));
+        if let Some(u) = &aus.umbau {
+            umbau_zeigen(u);
+        }
     }
     Ok(())
 }

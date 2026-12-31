@@ -28,12 +28,17 @@ const fn v(format: u32, von: &'static str, bis: &'static str) -> Version {
     Version { format, von, bis }
 }
 
+/// Der Platz in dieser Liste heißt im ganzen Programm „Stufe“.
+/// Manche Formatzahl gilt für mehrere Stufen, obwohl sich Dateinamen geändert haben.
 pub const VERSIONEN: &[Version] = &[
     v(1, "1.6.1", "1.8.9"),
     v(2, "1.9", "1.10.2"),
-    v(3, "1.11", "1.12.2"),
-    v(4, "1.13", "1.14.4"),
-    v(5, "1.15", "1.16.1"),
+    v(3, "1.11", "1.11.2"),
+    v(3, "1.12", "1.12.2"),
+    v(4, "1.13", "1.13.2"),
+    v(4, "1.14", "1.14.4"),
+    v(5, "1.15", "1.15.2"),
+    v(5, "1.16", "1.16.1"),
     v(6, "1.16.2", "1.16.5"),
     v(7, "1.17", "1.17.1"),
     v(8, "1.18", "1.18.2"),
@@ -58,87 +63,70 @@ pub const VERSIONEN: &[Version] = &[
     v(104, "26.4", "26.4.1"),
 ];
 
-/// Umbrüche, an denen eine neue Formatzahl allein nicht reicht.
-pub struct Umbruch {
-    pub ab: u32,
-    pub text: &'static str,
-    pub betrifft: fn(&str) -> bool,
+pub fn label(stufe: usize) -> String {
+    VERSIONEN[stufe].label()
 }
 
-pub const UMBRUECHE: &[Umbruch] = &[
-    Umbruch {
-        ab: 4,
-        text: "Zwischen 1.12 und 1.13 wurden Ordner und viele Dateinamen umbenannt (blocks → block, items → item). Diese Texturen greifen in der anderen Version nicht.",
-        betrifft: |p| {
-            [
-                "/textures/block/",
-                "/textures/blocks/",
-                "/textures/item/",
-                "/textures/items/",
-            ]
-            .iter()
-            .any(|t| p.contains(t))
-        },
-    },
-    Umbruch {
-        ab: 18,
-        text: "Seit 1.20.2 besteht die Oberfläche aus vielen Einzelbildern statt großer Sammelbilder. Leiste, Knöpfe und Symbole greifen in der anderen Version nicht oder nur teilweise.",
-        betrifft: |p| p.contains("/textures/gui/"),
-    },
-    Umbruch {
-        ab: 42,
-        text: "Seit 1.21.2 liegen Rüstungstexturen unter textures/entity/equipment statt textures/models/armor. Rüstungen greifen in der anderen Version nicht.",
-        betrifft: |p| {
-            p.contains("/textures/models/armor/") || p.contains("/textures/entity/equipment/")
-        },
-    },
-    Umbruch {
-        ab: 46,
-        text: "Seit 1.21.4 werden Varianten von Gegenständen über den Ordner items festgelegt. Eigene Gegenstandsmodelle können in der anderen Version fehlen.",
-        betrifft: |p| {
-            let mut t = p.split('/');
-            p.contains("/models/item/") || (t.next() == Some("assets") && t.nth(1) == Some("items"))
-        },
-    },
-];
-
-pub fn label(format: u32) -> String {
-    for v in VERSIONEN {
-        if v.format == format {
-            return v.label();
-        }
-    }
-    format!("Format {format}")
-}
-
-/// Sucht das Format zu einer Spielversion wie `1.8.9` oder `26.4`.
-pub fn format_zu(name: &str) -> Option<u32> {
+/// Sucht die Stufe zu einer Spielversion wie `1.8.9` oder `26.4`.
+pub fn stufe_zu(name: &str) -> Option<usize> {
     let teile = |s: &str| -> Option<Vec<u32>> { s.split('.').map(|t| t.parse().ok()).collect() };
     let gesucht = teile(name)?;
-    for v in VERSIONEN {
-        let (von, bis) = (teile(v.von)?, teile(v.bis)?);
-        if gesucht >= von && gesucht <= bis {
-            return Some(v.format);
+    for (stufe, v) in VERSIONEN.iter().enumerate() {
+        if gesucht >= teile(v.von)? && gesucht <= teile(v.bis)? {
+            return Some(stufe);
         }
     }
     None
 }
 
-/// Liest aus der pack.mcmeta, für welches Format das Pack gebaut ist.
-/// Bei einem Bereich zählt das obere Ende.
-pub fn quellformat(mcmeta: &Value) -> Option<u32> {
-    let pack = mcmeta.get("pack")?;
-    let zahl = |w: &Value| -> Option<u32> {
-        let w = if let Value::Array(a) = w {
-            a.first()?
-        } else {
-            w
-        };
-        w.as_u64().and_then(|z| u32::try_from(z).ok())
+/// Alle Stufen, die zu diesen Formatzahlen passen. Liegt keine darin, zählt die nächstältere.
+pub fn stufen_zu(von: u32, bis: u32) -> Vec<usize> {
+    let treffer: Vec<usize> = (0..VERSIONEN.len())
+        .filter(|&s| (von..=bis).contains(&VERSIONEN[s].format))
+        .collect();
+    if !treffer.is_empty() {
+        return treffer;
+    }
+    let davor = VERSIONEN.iter().rposition(|v| v.format <= bis).unwrap_or(0);
+    vec![davor]
+}
+
+fn formatzahl(w: &Value) -> Option<u32> {
+    let w = match w {
+        Value::Array(a) => a.first()?,
+        w => w,
     };
-    pack.get("max_format")
-        .and_then(zahl)
-        .or_else(|| pack.get("pack_format").and_then(zahl))
+    w.as_u64().and_then(|z| u32::try_from(z).ok())
+}
+
+/// Liest einen Formatbereich in allen Schreibweisen, die es je gab.
+pub fn bereich(w: &Value) -> Option<(u32, u32)> {
+    let von = w.get("min_format").and_then(formatzahl);
+    let bis = w.get("max_format").and_then(formatzahl);
+    if let (Some(von), Some(bis)) = (von, bis) {
+        return Some((von, bis));
+    }
+    let f = w.get("supported_formats").or_else(|| w.get("formats"))?;
+    match f {
+        Value::Array(a) => Some((formatzahl(a.first()?)?, formatzahl(a.get(1)?)?)),
+        Value::Object(o) => Some((
+            formatzahl(o.get("min_inclusive")?)?,
+            formatzahl(o.get("max_inclusive")?)?,
+        )),
+        w => formatzahl(w).map(|z| (z, z)),
+    }
+}
+
+/// Liest aus der pack.mcmeta, für welche Formate das Pack gebaut ist.
+pub fn quellformat(mcmeta: &Value) -> Option<(u32, u32)> {
+    let pack = mcmeta.get("pack")?;
+    let einzeln = pack.get("pack_format").and_then(formatzahl);
+    match (bereich(pack), einzeln) {
+        (Some((von, bis)), Some(z)) => Some((von.min(z), bis.max(z))),
+        (Some(b), None) => Some(b),
+        (None, Some(z)) => Some((z, z)),
+        (None, None) => None,
+    }
 }
 
 /// Setzt die pack.mcmeta auf genau ein Zielformat. Alles andere bleibt stehen.
@@ -170,6 +158,7 @@ pub fn auf_format(mcmeta: &Value, format: u32) -> Value {
     if !pack.contains_key("description") {
         pack.insert("description".into(), json!(""));
     }
+    neu.shift_remove("overlays");
     neu.insert("pack".into(), Value::Object(pack));
     Value::Object(neu)
 }
@@ -181,14 +170,17 @@ mod tests {
     #[test]
     fn versionen_sind_aufsteigend_und_lueckenlos_auffindbar() {
         for w in VERSIONEN.windows(2) {
-            assert!(w[0].format < w[1].format);
+            assert!(w[0].format <= w[1].format);
         }
-        assert_eq!(format_zu("1.8.9"), Some(1));
-        assert_eq!(format_zu("1.21.10"), Some(69));
-        assert_eq!(format_zu("26.3"), Some(97));
-        assert_eq!(format_zu("26.4.1"), Some(104));
-        assert_eq!(format_zu("1.5"), None);
-        assert_eq!(format_zu("unsinn"), None);
+        assert_eq!(stufe_zu("1.8.9"), Some(0));
+        assert_eq!(stufe_zu("1.21.10"), Some(24));
+        assert_eq!(stufe_zu("26.3"), Some(28));
+        assert_eq!(stufe_zu("26.4.1"), Some(29));
+        assert_eq!(stufe_zu("1.5"), None);
+        assert_eq!(stufe_zu("unsinn"), None);
+        assert_eq!(stufen_zu(4, 4), [4, 5]);
+        assert_eq!(stufen_zu(16, 17), [14]);
+        assert_eq!(stufen_zu(900, 900), [29]);
     }
 
     #[test]
@@ -207,10 +199,19 @@ mod tests {
 
     #[test]
     fn quellformat_versteht_alle_schreibweisen() {
-        assert_eq!(quellformat(&json!({"pack": {"pack_format": 9}})), Some(9));
+        assert_eq!(
+            quellformat(&json!({"pack": {"pack_format": 9}})),
+            Some((9, 9))
+        );
+        assert_eq!(
+            quellformat(
+                &json!({"pack": {"pack_format": 34, "supported_formats": {"min_inclusive": 15, "max_inclusive": 46}}})
+            ),
+            Some((15, 46))
+        );
         assert_eq!(
             quellformat(&json!({"pack": {"min_format": 69, "max_format": [97, 1]}})),
-            Some(97)
+            Some((69, 97))
         );
         assert_eq!(quellformat(&json!({"pack": {}})), None);
         assert_eq!(quellformat(&json!([])), None);

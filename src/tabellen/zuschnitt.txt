@@ -1,0 +1,1811 @@
+@4
+<painting/paintings_kristoffer_zetterstrand
+painting/back 240 0 16 16 256 256
+painting/kebab 0 0 16 16 256 256
+painting/aztec 16 0 16 16 256 256
+painting/alban 32 0 16 16 256 256
+painting/aztec2 48 0 16 16 256 256
+painting/bomb 64 0 16 16 256 256
+painting/plant 80 0 16 16 256 256
+painting/wasteland 96 0 16 16 256 256
+painting/pool 0 32 32 16 256 256
+painting/courbet 32 32 32 16 256 256
+painting/sea 64 32 32 16 256 256
+painting/sunset 96 32 32 16 256 256
+painting/creebet 128 32 32 16 256 256
+painting/wanderer 0 64 16 32 256 256
+painting/graham 16 64 16 32 256 256
+painting/match 0 128 32 32 256 256
+painting/bust 32 128 32 32 256 256
+painting/stage 64 128 32 32 256 256
+painting/void 96 128 32 32 256 256
+painting/skull_and_roses 128 128 32 32 256 256
+painting/wither 160 128 32 32 256 256
+painting/fighters 0 96 64 32 256 256
+painting/pointer 0 192 64 64 256 256
+painting/pigscene 64 192 64 64 256 256
+painting/burning_skull 128 192 64 64 256 256
+painting/skeleton 192 64 64 48 256 256
+painting/donkey_kong 192 112 64 48 256 256
+<gui/container/inventory
+mob_effect/speed 0 198 18 18 256 256
+mob_effect/slowness 18 198 18 18 256 256
+mob_effect/haste 36 198 18 18 256 256
+mob_effect/mining_fatigue 54 198 18 18 256 256
+mob_effect/strength 72 198 18 18 256 256
+mob_effect/jump_boost 36 216 18 18 256 256
+mob_effect/nausea 54 216 18 18 256 256
+mob_effect/regeneration 126 198 18 18 256 256
+mob_effect/resistance 108 216 18 18 256 256
+mob_effect/fire_resistance 126 216 18 18 256 256
+mob_effect/water_breathing 0 234 18 18 256 256
+mob_effect/invisibility 0 216 18 18 256 256
+mob_effect/blindness 90 216 18 18 256 256
+mob_effect/night_vision 72 216 18 18 256 256
+mob_effect/hunger 18 216 18 18 256 256
+mob_effect/weakness 90 198 18 18 256 256
+mob_effect/poison 108 198 18 18 256 256
+mob_effect/wither 18 234 18 18 256 256
+mob_effect/health_boost 126 234 18 18 256 256 ab=1
+mob_effect/absorption 36 234 18 18 256 256
+mob_effect/glowing 72 234 18 18 256 256 ab=1
+mob_effect/levitation 54 234 18 18 256 256 ab=1
+mob_effect/luck 90 234 18 18 256 256 ab=1
+mob_effect/unluck 108 234 18 18 256 256 ab=1
+mob_effect/slow_falling 144 198 18 18 256 256 ab=4
+mob_effect/conduit_power 162 198 18 18 256 256 ab=4
+mob_effect/dolphins_grace 180 198 18 18 256 256 ab=4
+<particle/particles
+particle/generic_0 0 0 8 8 256 256
+particle/generic_1 8 0 8 8 256 256
+particle/generic_2 16 0 8 8 256 256
+particle/generic_3 24 0 8 8 256 256
+particle/generic_4 32 0 8 8 256 256
+particle/generic_5 40 0 8 8 256 256
+particle/generic_6 48 0 8 8 256 256
+particle/generic_7 56 0 8 8 256 256
+particle/splash_0 24 8 8 8 256 256
+particle/splash_1 32 8 8 8 256 256
+particle/splash_2 40 8 8 8 256 256
+particle/splash_3 48 8 8 8 256 256
+particle/sga_a 8 112 8 8 256 256
+particle/sga_b 16 112 8 8 256 256
+particle/sga_c 24 112 8 8 256 256
+particle/sga_d 32 112 8 8 256 256
+particle/sga_e 40 112 8 8 256 256
+particle/sga_f 48 112 8 8 256 256
+particle/sga_g 56 112 8 8 256 256
+particle/sga_h 64 112 8 8 256 256
+particle/sga_i 72 112 8 8 256 256
+particle/sga_j 80 112 8 8 256 256
+particle/sga_k 88 112 8 8 256 256
+particle/sga_l 96 112 8 8 256 256
+particle/sga_m 104 112 8 8 256 256
+particle/sga_n 112 112 8 8 256 256
+particle/sga_o 120 112 8 8 256 256
+particle/sga_p 0 120 8 8 256 256
+particle/sga_q 8 120 8 8 256 256
+particle/sga_r 16 120 8 8 256 256
+particle/sga_s 24 120 8 8 256 256
+particle/sga_t 32 120 8 8 256 256
+particle/sga_u 40 120 8 8 256 256
+particle/sga_v 48 120 8 8 256 256
+particle/sga_w 56 120 8 8 256 256
+particle/sga_x 64 120 8 8 256 256
+particle/sga_y 72 120 8 8 256 256
+particle/sga_z 80 120 8 8 256 256
+particle/effect_0 0 64 8 8 256 256
+particle/effect_1 8 64 8 8 256 256
+particle/effect_2 16 64 8 8 256 256
+particle/effect_3 24 64 8 8 256 256
+particle/effect_4 32 64 8 8 256 256
+particle/effect_5 40 64 8 8 256 256
+particle/effect_6 48 64 8 8 256 256
+particle/effect_7 56 64 8 8 256 256
+particle/glitter_0 0 88 8 8 256 256 ab=1
+particle/glitter_1 8 88 8 8 256 256 ab=1
+particle/glitter_2 16 88 8 8 256 256 ab=1
+particle/glitter_3 24 88 8 8 256 256 ab=1
+particle/glitter_4 32 88 8 8 256 256 ab=1
+particle/glitter_5 40 88 8 8 256 256 ab=1
+particle/glitter_6 48 88 8 8 256 256 ab=1
+particle/glitter_7 56 88 8 8 256 256 ab=1
+particle/spark_0 0 80 8 8 256 256
+particle/spark_1 8 80 8 8 256 256
+particle/spark_2 16 80 8 8 256 256
+particle/spark_3 24 80 8 8 256 256
+particle/spark_4 32 80 8 8 256 256
+particle/spark_5 40 80 8 8 256 256
+particle/spark_6 48 80 8 8 256 256
+particle/spark_7 56 80 8 8 256 256
+particle/spell_0 0 72 8 8 256 256
+particle/spell_1 8 72 8 8 256 256
+particle/spell_2 16 72 8 8 256 256
+particle/spell_3 24 72 8 8 256 256
+particle/spell_4 32 72 8 8 256 256
+particle/spell_5 40 72 8 8 256 256
+particle/spell_6 48 72 8 8 256 256
+particle/spell_7 56 72 8 8 256 256
+particle/bubble_pop_0 0 131 16 16 256 256 ab=4
+particle/bubble_pop_1 16 131 16 16 256 256 ab=4
+particle/bubble_pop_2 32 131 16 16 256 256 ab=4
+particle/bubble_pop_3 48 131 16 16 256 256 ab=4
+particle/bubble_pop_4 64 131 16 16 256 256 ab=4
+particle/flash 32 16 32 32 256 256
+particle/nautilus 0 104 8 8 256 256 ab=4
+particle/note 0 32 8 8 256 256
+particle/angry 8 40 8 8 256 256
+particle/bubble 0 16 8 8 256 256
+particle/damage 24 32 8 8 256 256 ab=1
+particle/flame 0 24 8 8 256 256
+particle/lava 8 24 8 8 256 256
+particle/heart 0 40 8 8 256 256
+particle/glint 16 40 8 8 256 256
+particle/enchanted_hit 16 32 8 8 256 256
+particle/critical_hit 8 32 8 8 256 256
+particle/drip_hang 0 56 8 8 256 256
+particle/drip_fall 8 56 8 8 256 256
+particle/drip_land 16 56 8 8 256 256
+entity/fishing_hook 8 16 8 8 256 256
+<entity/explosion
+particle/explosion_0 0 0 32 32 128 128
+particle/explosion_1 32 0 32 32 128 128
+particle/explosion_2 64 0 32 32 128 128
+particle/explosion_3 96 0 32 32 128 128
+particle/explosion_4 0 32 32 32 128 128
+particle/explosion_5 32 32 32 32 128 128
+particle/explosion_6 64 32 32 32 128 128
+particle/explosion_7 96 32 32 32 128 128
+particle/explosion_8 0 64 32 32 128 128
+particle/explosion_9 32 64 32 32 128 128
+particle/explosion_10 64 64 32 32 128 128
+particle/explosion_11 96 64 32 32 128 128
+particle/explosion_12 0 96 32 32 128 128
+particle/explosion_13 32 96 32 32 128 128
+particle/explosion_14 64 96 32 32 128 128
+particle/explosion_15 96 96 32 32 128 128
+<entity/sweep
+particle/sweep_0 0 0 32 16 128 32 quad
+particle/sweep_1 32 0 32 16 128 32 quad
+particle/sweep_2 64 0 32 16 128 32 quad
+particle/sweep_3 96 0 32 16 128 32 quad
+particle/sweep_4 0 16 32 16 128 32 quad
+particle/sweep_5 32 16 32 16 128 32 quad
+particle/sweep_6 64 16 32 16 128 32 quad
+particle/sweep_7 96 16 32 16 128 32 quad
+@14
+<gui/chat_tags
+gui/sprites/icon/chat_modified 0 0 9 9 32 32
+<gui/container/creative_inventory/tabs
+gui/sprites/container/creative_inventory/scroller 232 0 12 15 256 256
+gui/sprites/container/creative_inventory/scroller_disabled 244 0 12 15 256 256
+gui/sprites/container/creative_inventory/tab_top_unselected_1 0 0 26 32 256 256
+gui/sprites/container/creative_inventory/tab_top_unselected_2 26 0 26 32 256 256
+gui/sprites/container/creative_inventory/tab_top_unselected_3 52 0 26 32 256 256
+gui/sprites/container/creative_inventory/tab_top_unselected_4 78 0 26 32 256 256
+gui/sprites/container/creative_inventory/tab_top_unselected_5 104 0 26 32 256 256
+gui/sprites/container/creative_inventory/tab_top_unselected_6 130 0 26 32 256 256
+gui/sprites/container/creative_inventory/tab_top_unselected_7 156 0 26 32 256 256
+gui/sprites/container/creative_inventory/tab_top_selected_1 0 32 26 32 256 256
+gui/sprites/container/creative_inventory/tab_top_selected_2 26 32 26 32 256 256
+gui/sprites/container/creative_inventory/tab_top_selected_3 52 32 26 32 256 256
+gui/sprites/container/creative_inventory/tab_top_selected_4 78 32 26 32 256 256
+gui/sprites/container/creative_inventory/tab_top_selected_5 104 32 26 32 256 256
+gui/sprites/container/creative_inventory/tab_top_selected_6 130 32 26 32 256 256
+gui/sprites/container/creative_inventory/tab_top_selected_7 156 32 26 32 256 256
+gui/sprites/container/creative_inventory/tab_bottom_unselected_1 0 64 26 32 256 256
+gui/sprites/container/creative_inventory/tab_bottom_unselected_2 26 64 26 32 256 256
+gui/sprites/container/creative_inventory/tab_bottom_unselected_3 52 64 26 32 256 256
+gui/sprites/container/creative_inventory/tab_bottom_unselected_4 78 64 26 32 256 256
+gui/sprites/container/creative_inventory/tab_bottom_unselected_5 104 64 26 32 256 256
+gui/sprites/container/creative_inventory/tab_bottom_unselected_6 130 64 26 32 256 256
+gui/sprites/container/creative_inventory/tab_bottom_unselected_7 156 64 26 32 256 256
+gui/sprites/container/creative_inventory/tab_bottom_selected_1 0 96 26 32 256 256
+gui/sprites/container/creative_inventory/tab_bottom_selected_2 26 96 26 32 256 256
+gui/sprites/container/creative_inventory/tab_bottom_selected_3 52 96 26 32 256 256
+gui/sprites/container/creative_inventory/tab_bottom_selected_4 78 96 26 32 256 256
+gui/sprites/container/creative_inventory/tab_bottom_selected_5 104 96 26 32 256 256
+gui/sprites/container/creative_inventory/tab_bottom_selected_6 130 96 26 32 256 256
+gui/sprites/container/creative_inventory/tab_bottom_selected_7 156 96 26 32 256 256
+<gui/advancements/tabs
+gui/sprites/advancements/tab_above_left_selected 0 32 28 32 256 256
+gui/sprites/advancements/tab_above_middle_selected 28 32 28 32 256 256
+gui/sprites/advancements/tab_above_right_selected 56 32 28 32 256 256
+gui/sprites/advancements/tab_above_left 0 0 28 32 256 256
+gui/sprites/advancements/tab_above_middle 28 0 28 32 256 256
+gui/sprites/advancements/tab_above_right 56 0 28 32 256 256
+gui/sprites/advancements/tab_below_left_selected 84 32 28 32 256 256
+gui/sprites/advancements/tab_below_middle_selected 112 32 28 32 256 256
+gui/sprites/advancements/tab_below_right_selected 140 32 28 32 256 256
+gui/sprites/advancements/tab_below_left 84 0 28 32 256 256
+gui/sprites/advancements/tab_below_middle 112 0 28 32 256 256
+gui/sprites/advancements/tab_below_right 140 0 28 32 256 256
+gui/sprites/advancements/tab_left_top_selected 0 92 32 28 256 256
+gui/sprites/advancements/tab_left_middle_selected 32 92 32 28 256 256
+gui/sprites/advancements/tab_left_bottom_selected 64 92 32 28 256 256
+gui/sprites/advancements/tab_left_top 0 64 32 28 256 256
+gui/sprites/advancements/tab_left_middle 32 64 32 28 256 256
+gui/sprites/advancements/tab_left_bottom 64 64 32 28 256 256
+gui/sprites/advancements/tab_right_top_selected 96 92 32 28 256 256
+gui/sprites/advancements/tab_right_middle_selected 128 92 32 28 256 256
+gui/sprites/advancements/tab_right_bottom_selected 160 92 32 28 256 256
+gui/sprites/advancements/tab_right_top 96 64 32 28 256 256
+gui/sprites/advancements/tab_right_middle 128 64 32 28 256 256
+gui/sprites/advancements/tab_right_bottom 160 64 32 28 256 256
+<gui/checkbox
+gui/sprites/widget/checkbox_selected_highlighted 20 20 20 20 64 64
+gui/sprites/widget/checkbox_selected 0 20 20 20 64 64
+gui/sprites/widget/checkbox_highlighted 20 0 20 20 64 64
+gui/sprites/widget/checkbox 0 0 20 20 64 64
+<gui/container/blast_furnace
+gui/sprites/container/blast_furnace/lit_progress 176 0 14 14 256 256
+gui/sprites/container/blast_furnace/burn_progress 176 14 24 16 256 256
+<realms:gui/realms/expired_icon
+gui/sprites/realm_status/expired 0 0 10 28 10 28
+<gui/server_selection
+gui/sprites/server_list/join_highlighted 0 32 32 32 256 256
+gui/sprites/server_list/join 0 0 32 32 256 256
+gui/sprites/server_list/move_up_highlighted 96 32 32 32 256 256
+gui/sprites/server_list/move_up 96 0 32 32 256 256
+gui/sprites/server_list/move_down_highlighted 64 32 32 32 256 256
+gui/sprites/server_list/move_down 64 0 32 32 256 256
+<gui/widgets
+gui/sprites/widget/button 0 66 200 20 256 256 meta={"gui":{"scaling":{"type":"nine_slice","width":200,"height":20,"border":{"left":20,"top":4,"right":20,"bottom":4}}}}
+gui/sprites/widget/button_disabled 0 46 200 20 256 256 meta={"gui":{"scaling":{"type":"nine_slice","width":200,"height":20,"border":{"left":20,"top":4,"right":20,"bottom":4}}}}
+gui/sprites/widget/button_highlighted 0 86 200 20 256 256 meta={"gui":{"scaling":{"type":"nine_slice","width":200,"height":20,"border":{"left":20,"top":4,"right":20,"bottom":4}}}}
+gui/sprites/widget/locked_button 0 146 20 20 256 256
+gui/sprites/widget/locked_button_highlighted 0 166 20 20 256 256
+gui/sprites/widget/locked_button_disabled 0 186 20 20 256 256
+gui/sprites/widget/unlocked_button 20 146 20 20 256 256
+gui/sprites/widget/unlocked_button_highlighted 20 166 20 20 256 256
+gui/sprites/widget/unlocked_button_disabled 20 186 20 20 256 256
+gui/sprites/hud/hotbar 0 0 182 22 256 256
+gui/sprites/hud/hotbar_selection 0 22 24 23 256 256
+gui/sprites/hud/hotbar_offhand_left 24 22 29 24 256 256 ab=1
+gui/sprites/hud/hotbar_offhand_right 53 22 29 24 256 256 ab=1
+gui/sprites/icon/draft_report 182 24 15 15 256 256
+<realms:gui/realms/cross_icon
+gui/sprites/widget/cross_button_highlighted 0 14 14 14 14 28
+gui/sprites/widget/cross_button 0 0 14 14 14 28
+<gui/info_icon
+gui/sprites/icon/info 0 0 20 20 20 20
+<gui/advancements/widgets
+gui/sprites/advancements/title_box 0 52 200 26 256 256 meta={"gui":{"scaling":{"type":"nine_slice","width":200,"height":26,"border":10}}}
+gui/sprites/advancements/box_obtained 0 0 200 26 256 256
+gui/sprites/advancements/task_frame_obtained 0 128 26 26 256 256
+gui/sprites/advancements/challenge_frame_obtained 26 128 26 26 256 256
+gui/sprites/advancements/goal_frame_obtained 52 128 26 26 256 256
+gui/sprites/advancements/box_unobtained 0 26 200 26 256 256
+gui/sprites/advancements/task_frame_unobtained 0 154 26 26 256 256
+gui/sprites/advancements/challenge_frame_unobtained 26 154 26 26 256 256
+gui/sprites/advancements/goal_frame_unobtained 52 154 26 26 256 256
+<gui/tab_button
+gui/sprites/widget/tab_selected 0 0 130 24 256 256 meta={"gui":{"scaling":{"type":"nine_slice","width":130,"height":24,"border":{"left":2,"top":2,"right":2,"bottom":0}}}}
+gui/sprites/widget/tab 0 48 130 24 256 256 meta={"gui":{"scaling":{"type":"nine_slice","width":130,"height":24,"border":{"left":2,"top":2,"right":2,"bottom":0}}}}
+gui/sprites/widget/tab_selected_highlighted 0 24 130 24 256 256 meta={"gui":{"scaling":{"type":"nine_slice","width":130,"height":24,"border":{"left":2,"top":2,"right":2,"bottom":0}}}}
+gui/sprites/widget/tab_highlighted 0 72 130 24 256 256 meta={"gui":{"scaling":{"type":"nine_slice","width":130,"height":24,"border":{"left":2,"top":2,"right":2,"bottom":0}}}}
+<gui/container/furnace
+gui/sprites/container/furnace/lit_progress 176 0 14 14 256 256
+gui/sprites/container/furnace/burn_progress 176 14 24 16 256 256
+<gui/container/brewing_stand
+gui/sprites/container/brewing_stand/fuel_length 176 29 18 4 256 256 ab=1
+gui/sprites/container/brewing_stand/brew_progress 176 0 9 28 256 256
+gui/sprites/container/brewing_stand/bubbles 185 0 12 29 256 256
+<realms:gui/realms/off_icon
+gui/sprites/realm_status/closed 0 0 10 28 10 28
+<gui/resource_packs
+gui/sprites/transferable_list/select_highlighted 0 32 32 32 256 256
+gui/sprites/transferable_list/select 0 0 32 32 256 256
+gui/sprites/transferable_list/unselect_highlighted 32 32 32 32 256 256
+gui/sprites/transferable_list/unselect 32 0 32 32 256 256
+gui/sprites/transferable_list/move_up_highlighted 96 32 32 32 256 256
+gui/sprites/transferable_list/move_up 96 0 32 32 256 256
+gui/sprites/transferable_list/move_down_highlighted 64 32 32 32 256 256
+gui/sprites/transferable_list/move_down 64 0 32 32 256 256
+<realms:gui/realms/user_icon
+gui/sprites/player_list/make_operator 0 0 8 7 8 14
+gui/sprites/player_list/make_operator_highlighted 0 7 8 7 8 14
+<gui/container/beacon
+gui/sprites/container/beacon/button_disabled 44 219 22 22 256 256
+gui/sprites/container/beacon/button_selected 22 219 22 22 256 256
+gui/sprites/container/beacon/button_highlighted 66 219 22 22 256 256
+gui/sprites/container/beacon/button 0 219 22 22 256 256
+gui/sprites/container/beacon/confirm 90 220 18 18 256 256
+gui/sprites/container/beacon/cancel 112 220 18 18 256 256
+<gui/toasts
+gui/sprites/toast/advancement 0 0 160 32 256 256
+gui/sprites/toast/recipe 0 32 160 32 256 256
+gui/sprites/toast/system 0 64 160 32 256 256 meta={"gui":{"scaling":{"type":"nine_slice","width":160,"height":32,"border":{"left":17,"top":27,"right":4,"bottom":4}}}}
+gui/sprites/toast/tutorial 0 96 160 32 256 256 meta={"gui":{"scaling":{"type":"nine_slice","width":160,"height":32,"border":3}}}
+gui/sprites/toast/movement_keys 176 0 20 20 256 256
+gui/sprites/toast/mouse 196 0 20 20 256 256
+gui/sprites/toast/tree 216 0 20 20 256 256
+gui/sprites/toast/recipe_book 176 20 20 20 256 256
+gui/sprites/toast/wooden_planks 196 20 20 20 256 256
+gui/sprites/toast/social_interactions 216 20 20 20 256 256
+gui/sprites/toast/right_click 236 20 20 20 256 256
+<realms:gui/realms/reject_icon
+gui/sprites/pending_invite/reject_highlighted 19 0 18 18 37 18
+gui/sprites/pending_invite/reject 0 0 18 18 37 18
+<gui/book
+gui/sprites/widget/page_forward_highlighted 23 192 23 13 256 256
+gui/sprites/widget/page_forward 0 192 23 13 256 256
+gui/sprites/widget/page_backward_highlighted 23 205 23 13 256 256
+gui/sprites/widget/page_backward 0 205 23 13 256 256
+<realms:gui/realms/accept_icon
+gui/sprites/pending_invite/accept_highlighted 19 0 18 18 37 18
+gui/sprites/pending_invite/accept 0 0 18 18 37 18
+<realms:gui/realms/world_icon
+gui/sprites/icon/new_realm 0 0 40 20 40 20
+<realms:gui/realms/expires_soon_icon
+gui/sprites/realm_status/expires_soon 0 0 20 28 20 28 meta={"animation":{"frametime":10,"height":28}} streifen=2
+<gui/report_button
+gui/sprites/social_interactions/report_button 0 0 20 20 64 64
+gui/sprites/social_interactions/report_button_disabled 0 40 20 20 64 64
+gui/sprites/social_interactions/report_button_highlighted 0 20 20 20 64 64
+<realms:gui/realms/news_notification_mainscreen
+gui/sprites/icon/news 0 0 40 40 40 40
+<realms:gui/realms/trial_icon
+gui/sprites/icon/trial_available 0 0 8 16 8 16 meta={"animation":{"frametime":20}}
+<gui/container/grindstone
+gui/sprites/container/grindstone/error 176 0 28 21 256 256
+<realms:gui/realms/restore_icon
+gui/sprites/backup/restore 0 0 17 10 17 20
+gui/sprites/backup/restore_highlighted 0 10 17 10 17 20
+<gui/container/villager2
+gui/sprites/container/villager/out_of_stock 311 0 28 21 512 256
+gui/sprites/container/villager/experience_bar_background 0 186 102 5 512 256
+gui/sprites/container/villager/experience_bar_current 0 191 102 5 512 256
+gui/sprites/container/villager/experience_bar_result 0 181 102 5 512 256
+gui/sprites/container/villager/scroller 0 199 6 27 512 256
+gui/sprites/container/villager/scroller_disabled 6 199 6 27 512 256
+gui/sprites/container/villager/trade_arrow_out_of_stock 25 171 10 9 512 256
+gui/sprites/container/villager/trade_arrow 15 171 10 9 512 256
+gui/sprites/container/villager/discount_strikethrough 0 176 9 2 512 256
+<realms:gui/realms/link_icons
+gui/sprites/icon/link_highlighted 15 0 15 15 30 15
+gui/sprites/icon/link 0 0 15 15 30 15
+<realms:gui/realms/trailer_icons
+gui/sprites/icon/video_link_highlighted 15 0 15 15 30 15
+gui/sprites/icon/video_link 0 0 15 15 30 15
+<realms:gui/realms/slot_frame
+gui/sprites/widget/slot_frame 0 0 80 80 80 80
+<gui/bars
+gui/sprites/boss_bar/pink_background 0 0 182 5 256 256
+gui/sprites/boss_bar/blue_background 0 10 182 5 256 256
+gui/sprites/boss_bar/red_background 0 20 182 5 256 256
+gui/sprites/boss_bar/green_background 0 30 182 5 256 256
+gui/sprites/boss_bar/yellow_background 0 40 182 5 256 256
+gui/sprites/boss_bar/purple_background 0 50 182 5 256 256
+gui/sprites/boss_bar/white_background 0 60 182 5 256 256
+gui/sprites/boss_bar/pink_progress 0 5 182 5 256 256
+gui/sprites/boss_bar/blue_progress 0 15 182 5 256 256
+gui/sprites/boss_bar/red_progress 0 25 182 5 256 256
+gui/sprites/boss_bar/green_progress 0 35 182 5 256 256
+gui/sprites/boss_bar/yellow_progress 0 45 182 5 256 256
+gui/sprites/boss_bar/purple_progress 0 55 182 5 256 256
+gui/sprites/boss_bar/white_progress 0 65 182 5 256 256
+gui/sprites/boss_bar/notched_6_background 0 80 182 5 256 256
+gui/sprites/boss_bar/notched_10_background 0 90 182 5 256 256
+gui/sprites/boss_bar/notched_12_background 0 100 182 5 256 256
+gui/sprites/boss_bar/notched_20_background 0 110 182 5 256 256
+gui/sprites/boss_bar/notched_6_progress 0 85 182 5 256 256
+gui/sprites/boss_bar/notched_10_progress 0 95 182 5 256 256
+gui/sprites/boss_bar/notched_12_progress 0 105 182 5 256 256
+gui/sprites/boss_bar/notched_20_progress 0 115 182 5 256 256
+<gui/container/smithing
+gui/sprites/container/smithing/error 176 0 28 21 256 256
+<gui/container/stonecutter
+gui/sprites/container/stonecutter/scroller 176 0 12 15 256 256
+gui/sprites/container/stonecutter/scroller_disabled 188 0 12 15 256 256
+gui/sprites/container/stonecutter/recipe_selected 0 184 16 18 256 256
+gui/sprites/container/stonecutter/recipe_highlighted 0 202 16 18 256 256
+gui/sprites/container/stonecutter/recipe 0 166 16 18 256 256
+<gui/slider
+gui/sprites/widget/slider_highlighted 0 20 200 20 256 256 meta={"gui":{"scaling":{"type":"nine_slice","width":200,"height":20,"border":{"left":20,"top":4,"right":20,"bottom":4}}}}
+gui/sprites/widget/slider 0 0 200 20 256 256 meta={"gui":{"scaling":{"type":"nine_slice","width":200,"height":20,"border":{"left":20,"top":4,"right":20,"bottom":4}}}}
+gui/sprites/widget/slider_handle_highlighted 0 60 200 20 256 256 meta={"gui":{"scaling":{"type":"nine_slice","width":200,"height":20,"border":{"left":20,"top":4,"right":20,"bottom":4}}}}
+gui/sprites/widget/slider_handle 0 40 200 20 256 256 meta={"gui":{"scaling":{"type":"nine_slice","width":200,"height":20,"border":{"left":20,"top":4,"right":20,"bottom":4}}}}
+<gui/container/gamemode_switcher
+gui/sprites/gamemode_switcher/slot 0 75 26 26 128 128
+gui/sprites/gamemode_switcher/selection 26 75 26 26 128 128
+<gui/world_selection
+gui/sprites/world_list/error_highlighted 96 32 32 32 256 256
+gui/sprites/world_list/error 96 0 32 32 256 256
+gui/sprites/world_list/marked_join_highlighted 32 32 32 32 256 256
+gui/sprites/world_list/marked_join 32 0 32 32 256 256
+gui/sprites/world_list/warning_highlighted 64 32 32 32 256 256
+gui/sprites/world_list/warning 64 0 32 32 256 256
+gui/sprites/world_list/join_highlighted 0 32 32 32 256 256
+gui/sprites/world_list/join 0 0 32 32 256 256
+<realms:gui/realms/op_icon
+gui/sprites/player_list/remove_operator 0 0 8 7 8 14
+gui/sprites/player_list/remove_operator_highlighted 0 7 8 7 8 14
+<realms:gui/realms/plus_icon
+gui/sprites/backup/changes 0 0 9 9 9 18
+gui/sprites/backup/changes_highlighted 0 9 9 9 9 18
+<gui/container/enchanting_table
+gui/sprites/container/enchanting_table/level_1 0 223 16 16 256 256
+gui/sprites/container/enchanting_table/level_2 16 223 16 16 256 256
+gui/sprites/container/enchanting_table/level_3 32 223 16 16 256 256
+gui/sprites/container/enchanting_table/level_1_disabled 0 239 16 16 256 256
+gui/sprites/container/enchanting_table/level_2_disabled 16 239 16 16 256 256
+gui/sprites/container/enchanting_table/level_3_disabled 32 239 16 16 256 256
+gui/sprites/container/enchanting_table/enchantment_slot_disabled 0 185 108 19 256 256
+gui/sprites/container/enchanting_table/enchantment_slot_highlighted 0 204 108 19 256 256
+gui/sprites/container/enchanting_table/enchantment_slot 0 166 108 19 256 256
+<gui/checkmark
+gui/sprites/icon/checkmark 0 0 9 8 9 8
+<gui/container/bundle
+gui/sprites/container/bundle/blocked_slot 0 40 18 20 128 128
+gui/sprites/container/bundle/slot 0 0 18 20 128 128
+<gui/container/horse
+gui/sprites/container/horse/chest_slots 0 166 90 54 256 256
+gui/sprites/container/horse/saddle_slot 18 220 18 18 256 256
+gui/sprites/container/horse/llama_armor_slot 36 220 18 18 256 256 ab=2
+gui/sprites/container/horse/armor_slot 0 220 18 18 256 256
+<realms:gui/realms/on_icon
+gui/sprites/realm_status/open 0 0 10 28 10 28
+<gui/container/anvil
+gui/sprites/container/anvil/text_field 0 166 110 16 256 256
+gui/sprites/container/anvil/text_field_disabled 0 182 110 16 256 256
+gui/sprites/container/anvil/error 176 0 28 21 256 256
+<realms:gui/realms/news_icon
+gui/sprites/widget/news_button_highlighted 20 0 20 20 40 20
+gui/sprites/widget/news_button 0 0 20 20 40 20
+<realms:gui/realms/invitation_icons
+gui/sprites/notification/1 0 0 8 8 48 16
+gui/sprites/notification/2 8 0 8 8 48 16
+gui/sprites/notification/3 16 0 8 8 48 16
+gui/sprites/notification/4 24 0 8 8 48 16
+gui/sprites/notification/5 32 0 8 8 48 16
+gui/sprites/notification/more 40 0 8 8 48 16
+<gui/recipe_book
+gui/sprites/recipe_book/furnace_filter_enabled 180 182 26 16 256 256
+gui/sprites/recipe_book/furnace_filter_disabled 152 182 26 16 256 256
+gui/sprites/recipe_book/furnace_filter_enabled_highlighted 180 200 26 16 256 256
+gui/sprites/recipe_book/furnace_filter_disabled_highlighted 152 200 26 16 256 256
+gui/sprites/recipe_book/overlay_recipe 82 208 32 32 256 256 meta={"gui":{"scaling":{"type":"nine_slice","width":32,"height":32,"border":4}}}
+gui/sprites/recipe_book/furnace_overlay_highlighted 152 156 24 24 256 256
+gui/sprites/recipe_book/furnace_overlay 152 130 24 24 256 256
+gui/sprites/recipe_book/crafting_overlay_highlighted 152 104 24 24 256 256
+gui/sprites/recipe_book/crafting_overlay 152 78 24 24 256 256
+gui/sprites/recipe_book/furnace_overlay_disabled_highlighted 178 156 24 24 256 256
+gui/sprites/recipe_book/furnace_overlay_disabled 178 130 24 24 256 256
+gui/sprites/recipe_book/crafting_overlay_disabled_highlighted 178 104 24 24 256 256
+gui/sprites/recipe_book/crafting_overlay_disabled 178 78 24 24 256 256
+gui/sprites/recipe_book/filter_enabled 180 41 26 16 256 256
+gui/sprites/recipe_book/filter_disabled 152 41 26 16 256 256
+gui/sprites/recipe_book/filter_enabled_highlighted 180 59 26 16 256 256
+gui/sprites/recipe_book/filter_disabled_highlighted 152 59 26 16 256 256
+gui/sprites/recipe_book/page_forward 1 208 12 17 256 256
+gui/sprites/recipe_book/page_forward_highlighted 1 226 12 17 256 256
+gui/sprites/recipe_book/page_backward 14 208 12 17 256 256
+gui/sprites/recipe_book/page_backward_highlighted 14 226 12 17 256 256
+gui/sprites/recipe_book/tab 153 2 35 27 256 256
+gui/sprites/recipe_book/tab_selected 188 2 35 27 256 256
+gui/sprites/recipe_book/slot_many_craftable 29 231 25 25 256 256
+gui/sprites/recipe_book/slot_craftable 29 206 25 25 256 256
+gui/sprites/recipe_book/slot_many_uncraftable 54 231 25 25 256 256
+gui/sprites/recipe_book/slot_uncraftable 54 206 25 25 256 256
+<gui/social_interactions
+gui/sprites/social_interactions/mute_button 0 38 20 20 256 256
+gui/sprites/social_interactions/mute_button_highlighted 0 58 20 20 256 256
+gui/sprites/social_interactions/unmute_button 20 38 20 20 256 256
+gui/sprites/social_interactions/unmute_button_highlighted 20 58 20 20 256 256
+gui/sprites/social_interactions/background 1 1 236 34 256 256 meta={"gui":{"scaling":{"type":"nine_slice","width":236,"height":34,"border":8}}}
+gui/sprites/icon/search 243 1 12 12 256 256
+<gui/spectator_widgets
+gui/sprites/spectator/teleport_to_player 0 0 16 16 256 256
+gui/sprites/spectator/teleport_to_team 16 0 16 16 256 256
+gui/sprites/spectator/close 128 0 16 16 256 256
+gui/sprites/spectator/scroll_left 144 0 16 16 256 256
+gui/sprites/spectator/scroll_right 160 0 16 16 256 256
+<gui/container/smoker
+gui/sprites/container/smoker/lit_progress 176 0 14 14 256 256
+gui/sprites/container/smoker/burn_progress 176 14 24 16 256 256
+<gui/recipe_button
+gui/sprites/recipe_book/button 0 0 20 18 256 256
+gui/sprites/recipe_book/button_highlighted 0 19 20 18 256 256
+<gui/icons
+gui/sprites/icon/ping_unknown 0 216 10 8 256 256
+gui/sprites/icon/ping_5 0 176 10 8 256 256
+gui/sprites/icon/ping_4 0 184 10 8 256 256
+gui/sprites/icon/ping_3 0 192 10 8 256 256
+gui/sprites/icon/ping_2 0 200 10 8 256 256
+gui/sprites/icon/ping_1 0 208 10 8 256 256
+gui/sprites/hud/heart/container_blinking 25 0 9 9 256 256
+gui/sprites/hud/heart/container 16 0 9 9 256 256
+gui/sprites/hud/heart/full_blinking 70 0 9 9 256 256
+gui/sprites/hud/heart/half_blinking 79 0 9 9 256 256
+gui/sprites/hud/heart/absorbing_full_blinking 160 0 9 9 256 256
+gui/sprites/hud/heart/full 52 0 9 9 256 256
+gui/sprites/hud/heart/absorbing_half_blinking 169 0 9 9 256 256
+gui/sprites/hud/heart/half 61 0 9 9 256 256
+gui/sprites/hud/crosshair 0 0 15 15 256 256
+gui/sprites/hud/crosshair_attack_indicator_full 68 94 16 16 256 256 ab=1
+gui/sprites/hud/crosshair_attack_indicator_background 36 94 16 4 256 256 ab=1
+gui/sprites/hud/crosshair_attack_indicator_progress 52 94 16 4 256 256 ab=1
+gui/sprites/hud/hotbar_attack_indicator_background 0 94 18 18 256 256 ab=1
+gui/sprites/hud/hotbar_attack_indicator_progress 18 94 18 18 256 256 ab=1
+gui/sprites/hud/jump_bar_background 0 84 182 5 256 256
+gui/sprites/hud/jump_bar_cooldown 0 74 182 5 256 256
+gui/sprites/hud/jump_bar_progress 0 89 182 5 256 256
+gui/sprites/hud/experience_bar_background 0 64 182 5 256 256
+gui/sprites/hud/experience_bar_progress 0 69 182 5 256 256
+gui/sprites/hud/armor_full 34 9 9 9 256 256
+gui/sprites/hud/armor_half 25 9 9 9 256 256
+gui/sprites/hud/armor_empty 16 9 9 9 256 256
+gui/sprites/hud/food_empty_hunger 133 27 9 9 256 256
+gui/sprites/hud/food_half_hunger 97 27 9 9 256 256
+gui/sprites/hud/food_full_hunger 88 27 9 9 256 256
+gui/sprites/hud/food_empty 16 27 9 9 256 256
+gui/sprites/hud/food_half 61 27 9 9 256 256
+gui/sprites/hud/food_full 52 27 9 9 256 256
+gui/sprites/hud/air 16 18 9 9 256 256
+gui/sprites/hud/air_bursting 25 18 9 9 256 256
+gui/sprites/hud/heart/container_hardcore 16 45 9 9 256 256
+gui/sprites/hud/heart/container_hardcore_blinking 25 45 9 9 256 256
+gui/sprites/hud/heart/hardcore_full 52 45 9 9 256 256
+gui/sprites/hud/heart/hardcore_full_blinking 70 45 9 9 256 256
+gui/sprites/hud/heart/hardcore_half 61 45 9 9 256 256
+gui/sprites/hud/heart/hardcore_half_blinking 79 45 9 9 256 256
+gui/sprites/hud/heart/poisoned_full 88 0 9 9 256 256
+gui/sprites/hud/heart/poisoned_full_blinking 106 0 9 9 256 256
+gui/sprites/hud/heart/poisoned_half 97 0 9 9 256 256
+gui/sprites/hud/heart/poisoned_half_blinking 115 0 9 9 256 256
+gui/sprites/hud/heart/poisoned_hardcore_full 88 45 9 9 256 256
+gui/sprites/hud/heart/poisoned_hardcore_full_blinking 106 45 9 9 256 256
+gui/sprites/hud/heart/poisoned_hardcore_half 97 45 9 9 256 256
+gui/sprites/hud/heart/poisoned_hardcore_half_blinking 115 45 9 9 256 256
+gui/sprites/hud/heart/withered_full 124 0 9 9 256 256
+gui/sprites/hud/heart/withered_full_blinking 142 0 9 9 256 256
+gui/sprites/hud/heart/withered_half 133 0 9 9 256 256
+gui/sprites/hud/heart/withered_half_blinking 151 0 9 9 256 256
+gui/sprites/hud/heart/withered_hardcore_full 124 45 9 9 256 256
+gui/sprites/hud/heart/withered_hardcore_full_blinking 142 45 9 9 256 256
+gui/sprites/hud/heart/withered_hardcore_half 133 45 9 9 256 256
+gui/sprites/hud/heart/withered_hardcore_half_blinking 151 45 9 9 256 256
+gui/sprites/hud/heart/absorbing_full 160 0 9 9 256 256
+gui/sprites/hud/heart/absorbing_half 169 0 9 9 256 256
+gui/sprites/hud/heart/absorbing_hardcore_full 160 45 9 9 256 256
+gui/sprites/hud/heart/absorbing_hardcore_full_blinking 160 45 9 9 256 256
+gui/sprites/hud/heart/absorbing_hardcore_half 169 45 9 9 256 256
+gui/sprites/hud/heart/absorbing_hardcore_half_blinking 169 45 9 9 256 256
+gui/sprites/hud/heart/frozen_full 178 0 9 9 256 256 ab=9
+gui/sprites/hud/heart/frozen_full_blinking 178 0 9 9 256 256 ab=9
+gui/sprites/hud/heart/frozen_half 187 0 9 9 256 256 ab=9
+gui/sprites/hud/heart/frozen_half_blinking 187 0 9 9 256 256 ab=9
+gui/sprites/hud/heart/frozen_hardcore_full 178 45 9 9 256 256 ab=9
+gui/sprites/hud/heart/frozen_hardcore_full_blinking 178 45 9 9 256 256 ab=9
+gui/sprites/hud/heart/frozen_hardcore_half 187 45 9 9 256 256 ab=9
+gui/sprites/hud/heart/frozen_hardcore_half_blinking 187 45 9 9 256 256 ab=9
+gui/sprites/hud/heart/vehicle_container 52 9 9 9 256 256
+gui/sprites/hud/heart/vehicle_full 88 9 9 9 256 256
+gui/sprites/hud/heart/vehicle_half 97 9 9 9 256 256
+gui/sprites/server_list/incompatible 0 216 10 8 256 256
+gui/sprites/server_list/unreachable 0 216 10 8 256 256
+gui/sprites/server_list/ping_5 0 176 10 8 256 256
+gui/sprites/server_list/ping_4 0 184 10 8 256 256
+gui/sprites/server_list/ping_3 0 192 10 8 256 256
+gui/sprites/server_list/ping_2 0 200 10 8 256 256
+gui/sprites/server_list/ping_1 0 208 10 8 256 256
+gui/sprites/server_list/pinging_1 10 176 10 8 256 256
+gui/sprites/server_list/pinging_2 10 184 10 8 256 256
+gui/sprites/server_list/pinging_3 10 192 10 8 256 256
+gui/sprites/server_list/pinging_4 10 200 10 8 256 256
+gui/sprites/server_list/pinging_5 10 208 10 8 256 256
+<gui/container/inventory
+gui/sprites/hud/effect_background_ambient 165 166 24 24 256 256 ab=1
+gui/sprites/hud/effect_background 141 166 24 24 256 256 ab=1
+gui/sprites/container/inventory/effect_background_large 0 166 120 32 256 256
+gui/sprites/container/inventory/effect_background_small 0 198 32 32 256 256 ab=10
+<gui/unseen_notification
+gui/sprites/icon/unseen_notification 0 0 10 10 10 10
+<gui/container/loom
+gui/sprites/container/loom/banner_slot 176 0 16 16 256 256
+gui/sprites/container/loom/dye_slot 192 0 16 16 256 256
+gui/sprites/container/loom/pattern_slot 208 0 16 16 256 256
+gui/sprites/container/loom/scroller 232 0 12 15 256 256
+gui/sprites/container/loom/scroller_disabled 244 0 12 15 256 256
+gui/sprites/container/loom/pattern_selected 0 180 14 14 256 256
+gui/sprites/container/loom/pattern_highlighted 0 194 14 14 256 256
+gui/sprites/container/loom/pattern 0 166 14 14 256 256
+gui/sprites/container/loom/error 176 17 17 16 256 256 rand=17,16,3,4,26,26
+<realms:gui/realms/invite_icon
+gui/sprites/icon/invite 0 0 18 15 18 30
+gui/sprites/icon/invite_highlighted 0 15 18 15 18 30
+<gui/container/cartography_table
+gui/sprites/container/cartography_table/error 226 132 28 21 256 256
+gui/sprites/container/cartography_table/scaled_map 176 66 66 66 256 256
+gui/sprites/container/cartography_table/duplicated_map 176 132 50 66 256 256
+gui/sprites/container/cartography_table/map 176 0 66 66 256 256
+gui/sprites/container/cartography_table/locked 52 214 10 14 256 256
+<realms:gui/realms/cross_player_icon
+gui/sprites/player_list/remove_player 0 0 8 7 8 14
+gui/sprites/player_list/remove_player_highlighted 0 7 8 7 8 14
+<gui/container/stats_icons
+gui/sprites/container/slot 0 0 18 18 128 128
+gui/sprites/statistics/block_mined 54 18 18 18 128 128
+gui/sprites/statistics/item_broken 72 18 18 18 128 128
+gui/sprites/statistics/item_crafted 18 18 18 18 128 128
+gui/sprites/statistics/item_used 36 18 18 18 128 128
+gui/sprites/statistics/item_picked_up 90 18 18 18 128 128 ab=1
+gui/sprites/statistics/item_dropped 108 18 18 18 128 128 ab=1
+gui/sprites/statistics/header 0 18 18 18 128 128
+gui/sprites/statistics/sort_up 36 0 18 18 128 128
+gui/sprites/statistics/sort_down 18 0 18 18 128 128
+<realms:gui/realms/adventure
+gui/realms/adventure 0 0 1 1 1 1
+<realms:gui/realms/darken
+gui/realms/darken 0 0 1 1 1 1
+<realms:gui/realms/empty_frame
+gui/realms/empty_frame 0 0 1 1 1 1
+<realms:gui/realms/experience
+gui/realms/experience 0 0 1 1 1 1
+<realms:gui/realms/inspiration
+gui/realms/inspiration 0 0 1 1 1 1
+<realms:gui/realms/new_world
+gui/realms/new_world 0 0 1 1 1 1
+<realms:gui/realms/popup
+gui/realms/popup 0 0 1 1 1 1
+<realms:gui/realms/survival_spawn
+gui/realms/survival_spawn 0 0 1 1 1 1
+<realms:gui/realms/upload
+gui/realms/upload 0 0 1 1 1 1
+<realms:gui/title/realms
+gui/title/realms 0 0 1 1 1 1
+<gui/advancements/backgrounds/adventure
+gui/advancements/backgrounds/adventure 0 0 1 1 1 1
+<gui/advancements/backgrounds/end
+gui/advancements/backgrounds/end 0 0 1 1 1 1
+<gui/advancements/backgrounds/husbandry
+gui/advancements/backgrounds/husbandry 0 0 1 1 1 1
+<gui/advancements/backgrounds/nether
+gui/advancements/backgrounds/nether 0 0 1 1 1 1
+<gui/advancements/backgrounds/stone
+gui/advancements/backgrounds/stone 0 0 1 1 1 1
+<gui/advancements/window
+gui/advancements/window 0 0 1 1 1 1
+<gui/container/creative_inventory/tab_inventory
+gui/container/creative_inventory/tab_inventory 0 0 1 1 1 1
+<gui/container/creative_inventory/tab_item_search
+gui/container/creative_inventory/tab_item_search 0 0 1 1 1 1
+<gui/container/creative_inventory/tab_items
+gui/container/creative_inventory/tab_items 0 0 1 1 1 1
+<gui/container/anvil
+gui/container/anvil 0 0 176 166 256 256 clip
+<gui/container/beacon
+gui/container/beacon 0 0 230 219 256 256 clip
+<gui/container/blast_furnace
+gui/container/blast_furnace 0 0 176 166 256 256 clip
+<gui/container/brewing_stand
+gui/container/brewing_stand 0 0 176 166 256 256 clip
+<gui/container/cartography_table
+gui/container/cartography_table 0 0 176 166 256 256 clip
+<gui/container/crafting_table
+gui/container/crafting_table 0 0 176 166 256 256 clip
+<gui/container/dispenser
+gui/container/dispenser 0 0 176 166 256 256 clip
+<gui/container/enchanting_table
+gui/container/enchanting_table 0 0 176 166 256 256 clip
+<gui/container/furnace
+gui/container/furnace 0 0 176 166 256 256 clip
+<gui/container/gamemode_switcher
+gui/container/gamemode_switcher 0 0 125 75 128 128 clip
+<gui/container/generic_54
+gui/container/generic_54 0 0 1 1 1 1
+<gui/container/grindstone
+gui/container/grindstone 0 0 176 166 256 256 clip
+<gui/container/hopper
+gui/container/hopper 0 0 176 133 256 256 clip
+<gui/container/horse
+gui/container/horse 0 0 176 166 256 256 clip
+<gui/container/inventory
+gui/container/inventory 0 0 176 166 256 256 clip
+<gui/container/loom
+gui/container/loom 0 0 176 166 256 256 clip
+<gui/container/shulker_box
+gui/container/shulker_box 0 0 176 166 256 256 clip
+<gui/container/smithing
+gui/container/smithing 0 0 176 166 256 256 clip
+<gui/container/smoker
+gui/container/smoker 0 0 176 166 256 256 clip
+<gui/container/stonecutter
+gui/container/stonecutter 0 0 176 166 256 256 clip
+<gui/container/villager2
+gui/container/villager 0 0 276 166 512 256 clip
+<gui/hanging_signs/acacia
+gui/hanging_signs/acacia 0 0 1 1 1 1
+<gui/hanging_signs/bamboo
+gui/hanging_signs/bamboo 0 0 1 1 1 1
+<gui/hanging_signs/birch
+gui/hanging_signs/birch 0 0 1 1 1 1
+<gui/hanging_signs/cherry
+gui/hanging_signs/cherry 0 0 1 1 1 1
+<gui/hanging_signs/crimson
+gui/hanging_signs/crimson 0 0 1 1 1 1
+<gui/hanging_signs/dark_oak
+gui/hanging_signs/dark_oak 0 0 1 1 1 1
+<gui/hanging_signs/jungle
+gui/hanging_signs/jungle 0 0 1 1 1 1
+<gui/hanging_signs/mangrove
+gui/hanging_signs/mangrove 0 0 1 1 1 1
+<gui/hanging_signs/oak
+gui/hanging_signs/oak 0 0 1 1 1 1
+<gui/hanging_signs/spruce
+gui/hanging_signs/spruce 0 0 1 1 1 1
+<gui/hanging_signs/warped
+gui/hanging_signs/warped 0 0 1 1 1 1
+<gui/presets/isles
+gui/presets/isles 0 0 1 1 1 1
+<gui/title/background/panorama_0
+gui/title/background/panorama_0 0 0 1 1 1 1
+<gui/title/background/panorama_1
+gui/title/background/panorama_1 0 0 1 1 1 1
+<gui/title/background/panorama_2
+gui/title/background/panorama_2 0 0 1 1 1 1
+<gui/title/background/panorama_3
+gui/title/background/panorama_3 0 0 1 1 1 1
+<gui/title/background/panorama_4
+gui/title/background/panorama_4 0 0 1 1 1 1
+<gui/title/background/panorama_5
+gui/title/background/panorama_5 0 0 1 1 1 1
+<gui/title/background/panorama_overlay
+gui/title/background/panorama_overlay 0 0 1 1 1 1
+<gui/title/edition
+gui/title/edition 0 0 1 1 1 1
+<gui/title/minceraft
+gui/title/minceraft 0 0 1 1 1 1
+<gui/title/minecraft
+gui/title/minecraft 0 0 1 1 1 1
+<gui/title/mojangstudios
+gui/title/mojangstudios 0 0 1 1 1 1
+<gui/book
+gui/book 20 1 146 180 256 256 clip
+<gui/demo_background
+gui/demo_background 0 0 1 1 1 1
+<gui/footer_separator
+gui/footer_separator 0 0 1 1 1 1
+<gui/header_separator
+gui/header_separator 0 0 1 1 1 1
+<gui/light_dirt_background
+gui/light_dirt_background 0 0 1 1 1 1
+<gui/options_background
+gui/options_background 0 0 1 1 1 1
+<gui/recipe_book
+gui/recipe_book 0 0 149 168 256 256 clip
+@16
+<map/map_icons
+map/decorations/player 0 0 8 8 128 128
+map/decorations/frame 8 0 8 8 128 128
+map/decorations/red_marker 16 0 8 8 128 128
+map/decorations/blue_marker 24 0 8 8 128 128
+map/decorations/target_x 32 0 8 8 128 128
+map/decorations/target_point 40 0 8 8 128 128
+map/decorations/player_off_map 48 0 8 8 128 128
+map/decorations/player_off_limits 56 0 8 8 128 128
+map/decorations/woodland_mansion 64 0 8 8 128 128
+map/decorations/ocean_monument 72 0 8 8 128 128
+map/decorations/white_banner 80 0 8 8 128 128
+map/decorations/orange_banner 88 0 8 8 128 128
+map/decorations/magenta_banner 96 0 8 8 128 128
+map/decorations/light_blue_banner 104 0 8 8 128 128
+map/decorations/yellow_banner 112 0 8 8 128 128
+map/decorations/lime_banner 120 0 8 8 128 128
+map/decorations/pink_banner 0 8 8 8 128 128
+map/decorations/gray_banner 8 8 8 8 128 128
+map/decorations/light_gray_banner 16 8 8 8 128 128
+map/decorations/cyan_banner 24 8 8 8 128 128
+map/decorations/purple_banner 32 8 8 8 128 128
+map/decorations/blue_banner 40 8 8 8 128 128
+map/decorations/brown_banner 48 8 8 8 128 128
+map/decorations/green_banner 56 8 8 8 128 128
+map/decorations/red_banner 64 8 8 8 128 128
+map/decorations/black_banner 72 8 8 8 128 128
+map/decorations/red_x 80 8 8 8 128 128
+map/decorations/desert_village 88 8 8 8 128 128 ab=15
+map/decorations/plains_village 96 8 8 8 128 128 ab=15
+map/decorations/savanna_village 104 8 8 8 128 128 ab=15
+map/decorations/snowy_village 112 8 8 8 128 128 ab=15
+map/decorations/taiga_village 120 8 8 8 128 128 ab=15
+map/decorations/jungle_temple 0 16 8 8 128 128 ab=15
+map/decorations/swamp_hut 8 16 8 8 128 128 ab=15
+@26
+<entity/bed/black
+<entity/bed/black
+block/black_bed_head_up 6 6 16 16 64 64
+block/black_bed_foot_up 6 28 16 16 64 64
+>block/black_bed_foot_south 16 16
+|22 22 16 6 64 64 0 7 v
+|53 3 3 3 64 64 0 13 -
+|56 3 3 3 64 64 3 13 -
+|59 15 3 3 64 64 10 13 -
+|50 15 3 3 64 64 13 13 -
+>block/black_bed_foot_west 16 16
+|0 28 6 16 64 64 0 7 3
+|56 0 3 3 64 64 7 13 v
+|59 3 3 3 64 64 10 13 -
+|50 3 3 3 64 64 13 13 -
+>block/black_bed_foot_east 16 16
+|22 28 6 16 64 64 0 7 1
+|53 15 3 3 64 64 0 13 -
+|56 15 3 3 64 64 3 13 -
+|56 12 3 3 64 64 6 13 3v
+>block/black_bed_head_east 16 16
+|22 6 6 16 64 64 0 7 1
+|56 18 3 3 64 64 7 13 2v
+|59 21 3 3 64 64 10 13 -
+|50 21 3 3 64 64 13 13 -
+>block/black_bed_head_west 16 16
+|0 6 6 16 64 64 0 7 3
+|53 9 3 3 64 64 0 13 -
+|56 9 3 3 64 64 3 13 -
+|56 6 3 3 64 64 6 13 1v
+<entity/bed/blue
+block/blue_bed_head_up 6 6 16 16 64 64
+block/blue_bed_foot_up 6 28 16 16 64 64
+>block/blue_bed_foot_south 16 16
+|22 22 16 6 64 64 0 7 v
+|53 3 3 3 64 64 0 13 -
+|56 3 3 3 64 64 3 13 -
+|59 15 3 3 64 64 10 13 -
+|50 15 3 3 64 64 13 13 -
+>block/blue_bed_foot_west 16 16
+|0 28 6 16 64 64 0 7 3
+|56 0 3 3 64 64 7 13 v
+|59 3 3 3 64 64 10 13 -
+|50 3 3 3 64 64 13 13 -
+>block/blue_bed_foot_east 16 16
+|22 28 6 16 64 64 0 7 1
+|53 15 3 3 64 64 0 13 -
+|56 15 3 3 64 64 3 13 -
+|56 12 3 3 64 64 6 13 3v
+>block/blue_bed_head_east 16 16
+|22 6 6 16 64 64 0 7 1
+|56 18 3 3 64 64 7 13 2v
+|59 21 3 3 64 64 10 13 -
+|50 21 3 3 64 64 13 13 -
+>block/blue_bed_head_west 16 16
+|0 6 6 16 64 64 0 7 3
+|53 9 3 3 64 64 0 13 -
+|56 9 3 3 64 64 3 13 -
+|56 6 3 3 64 64 6 13 1v
+<entity/bed/brown
+block/brown_bed_head_up 6 6 16 16 64 64
+block/brown_bed_foot_up 6 28 16 16 64 64
+>block/brown_bed_foot_south 16 16
+|22 22 16 6 64 64 0 7 v
+|53 3 3 3 64 64 0 13 -
+|56 3 3 3 64 64 3 13 -
+|59 15 3 3 64 64 10 13 -
+|50 15 3 3 64 64 13 13 -
+>block/brown_bed_foot_west 16 16
+|0 28 6 16 64 64 0 7 3
+|56 0 3 3 64 64 7 13 v
+|59 3 3 3 64 64 10 13 -
+|50 3 3 3 64 64 13 13 -
+>block/brown_bed_foot_east 16 16
+|22 28 6 16 64 64 0 7 1
+|53 15 3 3 64 64 0 13 -
+|56 15 3 3 64 64 3 13 -
+|56 12 3 3 64 64 6 13 3v
+>block/brown_bed_head_east 16 16
+|22 6 6 16 64 64 0 7 1
+|56 18 3 3 64 64 7 13 2v
+|59 21 3 3 64 64 10 13 -
+|50 21 3 3 64 64 13 13 -
+>block/brown_bed_head_west 16 16
+|0 6 6 16 64 64 0 7 3
+|53 9 3 3 64 64 0 13 -
+|56 9 3 3 64 64 3 13 -
+|56 6 3 3 64 64 6 13 1v
+<entity/bed/cyan
+block/cyan_bed_head_up 6 6 16 16 64 64
+block/cyan_bed_foot_up 6 28 16 16 64 64
+>block/cyan_bed_foot_south 16 16
+|22 22 16 6 64 64 0 7 v
+|53 3 3 3 64 64 0 13 -
+|56 3 3 3 64 64 3 13 -
+|59 15 3 3 64 64 10 13 -
+|50 15 3 3 64 64 13 13 -
+>block/cyan_bed_foot_west 16 16
+|0 28 6 16 64 64 0 7 3
+|56 0 3 3 64 64 7 13 v
+|59 3 3 3 64 64 10 13 -
+|50 3 3 3 64 64 13 13 -
+>block/cyan_bed_foot_east 16 16
+|22 28 6 16 64 64 0 7 1
+|53 15 3 3 64 64 0 13 -
+|56 15 3 3 64 64 3 13 -
+|56 12 3 3 64 64 6 13 3v
+>block/cyan_bed_head_east 16 16
+|22 6 6 16 64 64 0 7 1
+|56 18 3 3 64 64 7 13 2v
+|59 21 3 3 64 64 10 13 -
+|50 21 3 3 64 64 13 13 -
+>block/cyan_bed_head_west 16 16
+|0 6 6 16 64 64 0 7 3
+|53 9 3 3 64 64 0 13 -
+|56 9 3 3 64 64 3 13 -
+|56 6 3 3 64 64 6 13 1v
+<entity/bed/gray
+block/gray_bed_head_up 6 6 16 16 64 64
+block/gray_bed_foot_up 6 28 16 16 64 64
+>block/gray_bed_foot_south 16 16
+|22 22 16 6 64 64 0 7 v
+|53 3 3 3 64 64 0 13 -
+|56 3 3 3 64 64 3 13 -
+|59 15 3 3 64 64 10 13 -
+|50 15 3 3 64 64 13 13 -
+>block/gray_bed_foot_west 16 16
+|0 28 6 16 64 64 0 7 3
+|56 0 3 3 64 64 7 13 v
+|59 3 3 3 64 64 10 13 -
+|50 3 3 3 64 64 13 13 -
+>block/gray_bed_foot_east 16 16
+|22 28 6 16 64 64 0 7 1
+|53 15 3 3 64 64 0 13 -
+|56 15 3 3 64 64 3 13 -
+|56 12 3 3 64 64 6 13 3v
+>block/gray_bed_head_east 16 16
+|22 6 6 16 64 64 0 7 1
+|56 18 3 3 64 64 7 13 2v
+|59 21 3 3 64 64 10 13 -
+|50 21 3 3 64 64 13 13 -
+>block/gray_bed_head_west 16 16
+|0 6 6 16 64 64 0 7 3
+|53 9 3 3 64 64 0 13 -
+|56 9 3 3 64 64 3 13 -
+|56 6 3 3 64 64 6 13 1v
+<entity/bed/green
+block/green_bed_head_up 6 6 16 16 64 64
+block/green_bed_foot_up 6 28 16 16 64 64
+>block/green_bed_foot_south 16 16
+|22 22 16 6 64 64 0 7 v
+|53 3 3 3 64 64 0 13 -
+|56 3 3 3 64 64 3 13 -
+|59 15 3 3 64 64 10 13 -
+|50 15 3 3 64 64 13 13 -
+>block/green_bed_foot_west 16 16
+|0 28 6 16 64 64 0 7 3
+|56 0 3 3 64 64 7 13 v
+|59 3 3 3 64 64 10 13 -
+|50 3 3 3 64 64 13 13 -
+>block/green_bed_foot_east 16 16
+|22 28 6 16 64 64 0 7 1
+|53 15 3 3 64 64 0 13 -
+|56 15 3 3 64 64 3 13 -
+|56 12 3 3 64 64 6 13 3v
+>block/green_bed_head_east 16 16
+|22 6 6 16 64 64 0 7 1
+|56 18 3 3 64 64 7 13 2v
+|59 21 3 3 64 64 10 13 -
+|50 21 3 3 64 64 13 13 -
+>block/green_bed_head_west 16 16
+|0 6 6 16 64 64 0 7 3
+|53 9 3 3 64 64 0 13 -
+|56 9 3 3 64 64 3 13 -
+|56 6 3 3 64 64 6 13 1v
+<entity/bed/light_blue
+block/light_blue_bed_head_up 6 6 16 16 64 64
+block/light_blue_bed_foot_up 6 28 16 16 64 64
+>block/light_blue_bed_foot_south 16 16
+|22 22 16 6 64 64 0 7 v
+|53 3 3 3 64 64 0 13 -
+|56 3 3 3 64 64 3 13 -
+|59 15 3 3 64 64 10 13 -
+|50 15 3 3 64 64 13 13 -
+>block/light_blue_bed_foot_west 16 16
+|0 28 6 16 64 64 0 7 3
+|56 0 3 3 64 64 7 13 v
+|59 3 3 3 64 64 10 13 -
+|50 3 3 3 64 64 13 13 -
+>block/light_blue_bed_foot_east 16 16
+|22 28 6 16 64 64 0 7 1
+|53 15 3 3 64 64 0 13 -
+|56 15 3 3 64 64 3 13 -
+|56 12 3 3 64 64 6 13 3v
+>block/light_blue_bed_head_east 16 16
+|22 6 6 16 64 64 0 7 1
+|56 18 3 3 64 64 7 13 2v
+|59 21 3 3 64 64 10 13 -
+|50 21 3 3 64 64 13 13 -
+>block/light_blue_bed_head_west 16 16
+|0 6 6 16 64 64 0 7 3
+|53 9 3 3 64 64 0 13 -
+|56 9 3 3 64 64 3 13 -
+|56 6 3 3 64 64 6 13 1v
+<entity/bed/light_gray
+block/light_gray_bed_head_up 6 6 16 16 64 64
+block/light_gray_bed_foot_up 6 28 16 16 64 64
+>block/light_gray_bed_foot_south 16 16
+|22 22 16 6 64 64 0 7 v
+|53 3 3 3 64 64 0 13 -
+|56 3 3 3 64 64 3 13 -
+|59 15 3 3 64 64 10 13 -
+|50 15 3 3 64 64 13 13 -
+>block/light_gray_bed_foot_west 16 16
+|0 28 6 16 64 64 0 7 3
+|56 0 3 3 64 64 7 13 v
+|59 3 3 3 64 64 10 13 -
+|50 3 3 3 64 64 13 13 -
+>block/light_gray_bed_foot_east 16 16
+|22 28 6 16 64 64 0 7 1
+|53 15 3 3 64 64 0 13 -
+|56 15 3 3 64 64 3 13 -
+|56 12 3 3 64 64 6 13 3v
+>block/light_gray_bed_head_east 16 16
+|22 6 6 16 64 64 0 7 1
+|56 18 3 3 64 64 7 13 2v
+|59 21 3 3 64 64 10 13 -
+|50 21 3 3 64 64 13 13 -
+>block/light_gray_bed_head_west 16 16
+|0 6 6 16 64 64 0 7 3
+|53 9 3 3 64 64 0 13 -
+|56 9 3 3 64 64 3 13 -
+|56 6 3 3 64 64 6 13 1v
+<entity/bed/lime
+block/lime_bed_head_up 6 6 16 16 64 64
+block/lime_bed_foot_up 6 28 16 16 64 64
+>block/lime_bed_foot_south 16 16
+|22 22 16 6 64 64 0 7 v
+|53 3 3 3 64 64 0 13 -
+|56 3 3 3 64 64 3 13 -
+|59 15 3 3 64 64 10 13 -
+|50 15 3 3 64 64 13 13 -
+>block/lime_bed_foot_west 16 16
+|0 28 6 16 64 64 0 7 3
+|56 0 3 3 64 64 7 13 v
+|59 3 3 3 64 64 10 13 -
+|50 3 3 3 64 64 13 13 -
+>block/lime_bed_foot_east 16 16
+|22 28 6 16 64 64 0 7 1
+|53 15 3 3 64 64 0 13 -
+|56 15 3 3 64 64 3 13 -
+|56 12 3 3 64 64 6 13 3v
+>block/lime_bed_head_east 16 16
+|22 6 6 16 64 64 0 7 1
+|56 18 3 3 64 64 7 13 2v
+|59 21 3 3 64 64 10 13 -
+|50 21 3 3 64 64 13 13 -
+>block/lime_bed_head_west 16 16
+|0 6 6 16 64 64 0 7 3
+|53 9 3 3 64 64 0 13 -
+|56 9 3 3 64 64 3 13 -
+|56 6 3 3 64 64 6 13 1v
+<entity/bed/magenta
+block/magenta_bed_head_up 6 6 16 16 64 64
+block/magenta_bed_foot_up 6 28 16 16 64 64
+>block/magenta_bed_foot_south 16 16
+|22 22 16 6 64 64 0 7 v
+|53 3 3 3 64 64 0 13 -
+|56 3 3 3 64 64 3 13 -
+|59 15 3 3 64 64 10 13 -
+|50 15 3 3 64 64 13 13 -
+>block/magenta_bed_foot_west 16 16
+|0 28 6 16 64 64 0 7 3
+|56 0 3 3 64 64 7 13 v
+|59 3 3 3 64 64 10 13 -
+|50 3 3 3 64 64 13 13 -
+>block/magenta_bed_foot_east 16 16
+|22 28 6 16 64 64 0 7 1
+|53 15 3 3 64 64 0 13 -
+|56 15 3 3 64 64 3 13 -
+|56 12 3 3 64 64 6 13 3v
+>block/magenta_bed_head_east 16 16
+|22 6 6 16 64 64 0 7 1
+|56 18 3 3 64 64 7 13 2v
+|59 21 3 3 64 64 10 13 -
+|50 21 3 3 64 64 13 13 -
+>block/magenta_bed_head_west 16 16
+|0 6 6 16 64 64 0 7 3
+|53 9 3 3 64 64 0 13 -
+|56 9 3 3 64 64 3 13 -
+|56 6 3 3 64 64 6 13 1v
+<entity/bed/orange
+block/orange_bed_head_up 6 6 16 16 64 64
+block/orange_bed_foot_up 6 28 16 16 64 64
+>block/orange_bed_foot_south 16 16
+|22 22 16 6 64 64 0 7 v
+|53 3 3 3 64 64 0 13 -
+|56 3 3 3 64 64 3 13 -
+|59 15 3 3 64 64 10 13 -
+|50 15 3 3 64 64 13 13 -
+>block/orange_bed_foot_west 16 16
+|0 28 6 16 64 64 0 7 3
+|56 0 3 3 64 64 7 13 v
+|59 3 3 3 64 64 10 13 -
+|50 3 3 3 64 64 13 13 -
+>block/orange_bed_foot_east 16 16
+|22 28 6 16 64 64 0 7 1
+|53 15 3 3 64 64 0 13 -
+|56 15 3 3 64 64 3 13 -
+|56 12 3 3 64 64 6 13 3v
+>block/orange_bed_head_east 16 16
+|22 6 6 16 64 64 0 7 1
+|56 18 3 3 64 64 7 13 2v
+|59 21 3 3 64 64 10 13 -
+|50 21 3 3 64 64 13 13 -
+>block/orange_bed_head_west 16 16
+|0 6 6 16 64 64 0 7 3
+|53 9 3 3 64 64 0 13 -
+|56 9 3 3 64 64 3 13 -
+|56 6 3 3 64 64 6 13 1v
+<entity/bed/pink
+block/pink_bed_head_up 6 6 16 16 64 64
+block/pink_bed_foot_up 6 28 16 16 64 64
+>block/pink_bed_foot_south 16 16
+|22 22 16 6 64 64 0 7 v
+|53 3 3 3 64 64 0 13 -
+|56 3 3 3 64 64 3 13 -
+|59 15 3 3 64 64 10 13 -
+|50 15 3 3 64 64 13 13 -
+>block/pink_bed_foot_west 16 16
+|0 28 6 16 64 64 0 7 3
+|56 0 3 3 64 64 7 13 v
+|59 3 3 3 64 64 10 13 -
+|50 3 3 3 64 64 13 13 -
+>block/pink_bed_foot_east 16 16
+|22 28 6 16 64 64 0 7 1
+|53 15 3 3 64 64 0 13 -
+|56 15 3 3 64 64 3 13 -
+|56 12 3 3 64 64 6 13 3v
+>block/pink_bed_head_east 16 16
+|22 6 6 16 64 64 0 7 1
+|56 18 3 3 64 64 7 13 2v
+|59 21 3 3 64 64 10 13 -
+|50 21 3 3 64 64 13 13 -
+>block/pink_bed_head_west 16 16
+|0 6 6 16 64 64 0 7 3
+|53 9 3 3 64 64 0 13 -
+|56 9 3 3 64 64 3 13 -
+|56 6 3 3 64 64 6 13 1v
+<entity/bed/purple
+block/purple_bed_head_up 6 6 16 16 64 64
+block/purple_bed_foot_up 6 28 16 16 64 64
+>block/purple_bed_foot_south 16 16
+|22 22 16 6 64 64 0 7 v
+|53 3 3 3 64 64 0 13 -
+|56 3 3 3 64 64 3 13 -
+|59 15 3 3 64 64 10 13 -
+|50 15 3 3 64 64 13 13 -
+>block/purple_bed_foot_west 16 16
+|0 28 6 16 64 64 0 7 3
+|56 0 3 3 64 64 7 13 v
+|59 3 3 3 64 64 10 13 -
+|50 3 3 3 64 64 13 13 -
+>block/purple_bed_foot_east 16 16
+|22 28 6 16 64 64 0 7 1
+|53 15 3 3 64 64 0 13 -
+|56 15 3 3 64 64 3 13 -
+|56 12 3 3 64 64 6 13 3v
+>block/purple_bed_head_east 16 16
+|22 6 6 16 64 64 0 7 1
+|56 18 3 3 64 64 7 13 2v
+|59 21 3 3 64 64 10 13 -
+|50 21 3 3 64 64 13 13 -
+>block/purple_bed_head_west 16 16
+|0 6 6 16 64 64 0 7 3
+|53 9 3 3 64 64 0 13 -
+|56 9 3 3 64 64 3 13 -
+|56 6 3 3 64 64 6 13 1v
+<entity/bed/red
+block/red_bed_head_up 6 6 16 16 64 64
+block/red_bed_foot_up 6 28 16 16 64 64
+>block/red_bed_foot_south 16 16
+|22 22 16 6 64 64 0 7 v
+|53 3 3 3 64 64 0 13 -
+|56 3 3 3 64 64 3 13 -
+|59 15 3 3 64 64 10 13 -
+|50 15 3 3 64 64 13 13 -
+>block/red_bed_foot_west 16 16
+|0 28 6 16 64 64 0 7 3
+|56 0 3 3 64 64 7 13 v
+|59 3 3 3 64 64 10 13 -
+|50 3 3 3 64 64 13 13 -
+>block/red_bed_foot_east 16 16
+|22 28 6 16 64 64 0 7 1
+|53 15 3 3 64 64 0 13 -
+|56 15 3 3 64 64 3 13 -
+|56 12 3 3 64 64 6 13 3v
+>block/red_bed_head_east 16 16
+|22 6 6 16 64 64 0 7 1
+|56 18 3 3 64 64 7 13 2v
+|59 21 3 3 64 64 10 13 -
+|50 21 3 3 64 64 13 13 -
+>block/red_bed_head_west 16 16
+|0 6 6 16 64 64 0 7 3
+|53 9 3 3 64 64 0 13 -
+|56 9 3 3 64 64 3 13 -
+|56 6 3 3 64 64 6 13 1v
+<entity/bed/white
+block/white_bed_head_up 6 6 16 16 64 64
+block/white_bed_foot_up 6 28 16 16 64 64
+>block/white_bed_foot_south 16 16
+|22 22 16 6 64 64 0 7 v
+|53 3 3 3 64 64 0 13 -
+|56 3 3 3 64 64 3 13 -
+|59 15 3 3 64 64 10 13 -
+|50 15 3 3 64 64 13 13 -
+>block/white_bed_foot_west 16 16
+|0 28 6 16 64 64 0 7 3
+|56 0 3 3 64 64 7 13 v
+|59 3 3 3 64 64 10 13 -
+|50 3 3 3 64 64 13 13 -
+>block/white_bed_foot_east 16 16
+|22 28 6 16 64 64 0 7 1
+|53 15 3 3 64 64 0 13 -
+|56 15 3 3 64 64 3 13 -
+|56 12 3 3 64 64 6 13 3v
+>block/white_bed_head_east 16 16
+|22 6 6 16 64 64 0 7 1
+|56 18 3 3 64 64 7 13 2v
+|59 21 3 3 64 64 10 13 -
+|50 21 3 3 64 64 13 13 -
+>block/white_bed_head_west 16 16
+|0 6 6 16 64 64 0 7 3
+|53 9 3 3 64 64 0 13 -
+|56 9 3 3 64 64 3 13 -
+|56 6 3 3 64 64 6 13 1v
+<entity/bed/yellow
+block/yellow_bed_head_up 6 6 16 16 64 64
+block/yellow_bed_foot_up 6 28 16 16 64 64
+>block/yellow_bed_foot_south 16 16
+|22 22 16 6 64 64 0 7 v
+|53 3 3 3 64 64 0 13 -
+|56 3 3 3 64 64 3 13 -
+|59 15 3 3 64 64 10 13 -
+|50 15 3 3 64 64 13 13 -
+>block/yellow_bed_foot_west 16 16
+|0 28 6 16 64 64 0 7 3
+|56 0 3 3 64 64 7 13 v
+|59 3 3 3 64 64 10 13 -
+|50 3 3 3 64 64 13 13 -
+>block/yellow_bed_foot_east 16 16
+|22 28 6 16 64 64 0 7 1
+|53 15 3 3 64 64 0 13 -
+|56 15 3 3 64 64 3 13 -
+|56 12 3 3 64 64 6 13 3v
+>block/yellow_bed_head_east 16 16
+|22 6 6 16 64 64 0 7 1
+|56 18 3 3 64 64 7 13 2v
+|59 21 3 3 64 64 10 13 -
+|50 21 3 3 64 64 13 13 -
+>block/yellow_bed_head_west 16 16
+|0 6 6 16 64 64 0 7 3
+|53 9 3 3 64 64 0 13 -
+|56 9 3 3 64 64 3 13 -
+|56 6 3 3 64 64 6 13 1v
+<entity/signs/acacia
+>gui/signs/acacia 24 26
+|2 2 24 12 64 32 0 0 -
+|2 16 2 14 64 32 11 12 -
+>block/acacia_sign 32 32
+|2 0 24 14 64 32 0 0 -
+|26 2 2 12 64 32 24 2 -
+|28 2 24 12 64 32 0 16 -
+|0 2 2 12 64 32 24 16 -
+|26 0 24 2 64 32 0 28 v
+|2 16 4 14 64 32 28 0 -
+|6 16 2 14 64 32 28 16 -
+|0 16 2 14 64 32 30 16 -
+|4 14 2 2 64 32 28 30 v
+<entity/signs/birch
+>gui/signs/birch 24 26
+|2 2 24 12 64 32 0 0 -
+|2 16 2 14 64 32 11 12 -
+>block/birch_sign 32 32
+|2 0 24 14 64 32 0 0 -
+|26 2 2 12 64 32 24 2 -
+|28 2 24 12 64 32 0 16 -
+|0 2 2 12 64 32 24 16 -
+|26 0 24 2 64 32 0 28 v
+|2 16 4 14 64 32 28 0 -
+|6 16 2 14 64 32 28 16 -
+|0 16 2 14 64 32 30 16 -
+|4 14 2 2 64 32 28 30 v
+<entity/signs/crimson
+>gui/signs/crimson 24 26
+|2 2 24 12 64 32 0 0 -
+|2 16 2 14 64 32 11 12 -
+>block/crimson_sign 32 32
+|2 0 24 14 64 32 0 0 -
+|26 2 2 12 64 32 24 2 -
+|28 2 24 12 64 32 0 16 -
+|0 2 2 12 64 32 24 16 -
+|26 0 24 2 64 32 0 28 v
+|2 16 4 14 64 32 28 0 -
+|6 16 2 14 64 32 28 16 -
+|0 16 2 14 64 32 30 16 -
+|4 14 2 2 64 32 28 30 v
+<entity/signs/mangrove
+>gui/signs/mangrove 24 26
+|2 2 24 12 64 32 0 0 -
+|2 16 2 14 64 32 11 12 -
+>block/mangrove_sign 32 32
+|2 0 24 14 64 32 0 0 -
+|26 2 2 12 64 32 24 2 -
+|28 2 24 12 64 32 0 16 -
+|0 2 2 12 64 32 24 16 -
+|26 0 24 2 64 32 0 28 v
+|2 16 4 14 64 32 28 0 -
+|6 16 2 14 64 32 28 16 -
+|0 16 2 14 64 32 30 16 -
+|4 14 2 2 64 32 28 30 v
+<entity/signs/pale_oak
+>gui/signs/pale_oak 24 26
+|2 2 24 12 64 32 0 0 -
+|2 16 2 14 64 32 11 12 -
+>block/pale_oak_sign 32 32
+|2 0 24 14 64 32 0 0 -
+|26 2 2 12 64 32 24 2 -
+|28 2 24 12 64 32 0 16 -
+|0 2 2 12 64 32 24 16 -
+|26 0 24 2 64 32 0 28 v
+|2 16 4 14 64 32 28 0 -
+|6 16 2 14 64 32 28 16 -
+|0 16 2 14 64 32 30 16 -
+|4 14 2 2 64 32 28 30 v
+<entity/signs/warped
+>gui/signs/warped 24 26
+|2 2 24 12 64 32 0 0 -
+|2 16 2 14 64 32 11 12 -
+>block/warped_sign 32 32
+|2 0 24 14 64 32 0 0 -
+|26 2 2 12 64 32 24 2 -
+|28 2 24 12 64 32 0 16 -
+|0 2 2 12 64 32 24 16 -
+|26 0 24 2 64 32 0 28 v
+|2 16 4 14 64 32 28 0 -
+|6 16 2 14 64 32 28 16 -
+|0 16 2 14 64 32 30 16 -
+|4 14 2 2 64 32 28 30 v
+<entity/signs/bamboo
+>gui/signs/bamboo 24 26
+|2 2 24 12 64 32 0 0 -
+|2 16 2 14 64 32 11 12 -
+>block/bamboo_sign 32 32
+|2 0 24 14 64 32 0 0 -
+|26 2 2 12 64 32 24 2 -
+|28 2 24 12 64 32 0 16 -
+|0 2 2 12 64 32 24 16 -
+|26 0 24 2 64 32 0 28 v
+|2 16 4 14 64 32 28 0 -
+|6 16 2 14 64 32 28 16 -
+|0 16 2 14 64 32 30 16 -
+|4 14 2 2 64 32 28 30 v
+<entity/signs/cherry
+>gui/signs/cherry 24 26
+|2 2 24 12 64 32 0 0 -
+|2 16 2 14 64 32 11 12 -
+>block/cherry_sign 32 32
+|2 0 24 14 64 32 0 0 -
+|26 2 2 12 64 32 24 2 -
+|28 2 24 12 64 32 0 16 -
+|0 2 2 12 64 32 24 16 -
+|26 0 24 2 64 32 0 28 v
+|2 16 4 14 64 32 28 0 -
+|6 16 2 14 64 32 28 16 -
+|0 16 2 14 64 32 30 16 -
+|4 14 2 2 64 32 28 30 v
+<entity/signs/dark_oak
+>gui/signs/dark_oak 24 26
+|2 2 24 12 64 32 0 0 -
+|2 16 2 14 64 32 11 12 -
+>block/dark_oak_sign 32 32
+|2 0 24 14 64 32 0 0 -
+|26 2 2 12 64 32 24 2 -
+|28 2 24 12 64 32 0 16 -
+|0 2 2 12 64 32 24 16 -
+|26 0 24 2 64 32 0 28 v
+|2 16 4 14 64 32 28 0 -
+|6 16 2 14 64 32 28 16 -
+|0 16 2 14 64 32 30 16 -
+|4 14 2 2 64 32 28 30 v
+<entity/signs/jungle
+>gui/signs/jungle 24 26
+|2 2 24 12 64 32 0 0 -
+|2 16 2 14 64 32 11 12 -
+>block/jungle_sign 32 32
+|2 0 24 14 64 32 0 0 -
+|26 2 2 12 64 32 24 2 -
+|28 2 24 12 64 32 0 16 -
+|0 2 2 12 64 32 24 16 -
+|26 0 24 2 64 32 0 28 v
+|2 16 4 14 64 32 28 0 -
+|6 16 2 14 64 32 28 16 -
+|0 16 2 14 64 32 30 16 -
+|4 14 2 2 64 32 28 30 v
+<entity/signs/oak
+>gui/signs/oak 24 26
+|2 2 24 12 64 32 0 0 -
+|2 16 2 14 64 32 11 12 -
+>block/oak_sign 32 32
+|2 0 24 14 64 32 0 0 -
+|26 2 2 12 64 32 24 2 -
+|28 2 24 12 64 32 0 16 -
+|0 2 2 12 64 32 24 16 -
+|26 0 24 2 64 32 0 28 v
+|2 16 4 14 64 32 28 0 -
+|6 16 2 14 64 32 28 16 -
+|0 16 2 14 64 32 30 16 -
+|4 14 2 2 64 32 28 30 v
+<entity/signs/spruce
+>gui/signs/spruce 24 26
+|2 2 24 12 64 32 0 0 -
+|2 16 2 14 64 32 11 12 -
+>block/spruce_sign 32 32
+|2 0 24 14 64 32 0 0 -
+|26 2 2 12 64 32 24 2 -
+|28 2 24 12 64 32 0 16 -
+|0 2 2 12 64 32 24 16 -
+|26 0 24 2 64 32 0 28 v
+|2 16 4 14 64 32 28 0 -
+|6 16 2 14 64 32 28 16 -
+|0 16 2 14 64 32 30 16 -
+|4 14 2 2 64 32 28 30 v
+<entity/signs/hanging/acacia
+>block/acacia_hanging_sign 32 32
+|0 14 32 10 64 32 0 16 -
+|2 12 14 2 64 32 2 14 -
+|16 12 14 2 64 32 2 26 v
+|4 0 16 6 64 32 0 0 -
+|20 0 16 4 64 32 0 9 2
+|20 4 4 2 64 32 16 4 -
+|24 4 16 2 64 32 0 7 -
+|0 4 4 2 64 32 16 7 -
+|14 6 12 6 64 32 20 0 -
+|0 6 9 6 64 32 22 7 -
+<entity/signs/hanging/birch
+>block/birch_hanging_sign 32 32
+|0 14 32 10 64 32 0 16 -
+|2 12 14 2 64 32 2 14 -
+|16 12 14 2 64 32 2 26 v
+|4 0 16 6 64 32 0 0 -
+|20 0 16 4 64 32 0 9 2
+|20 4 4 2 64 32 16 4 -
+|24 4 16 2 64 32 0 7 -
+|0 4 4 2 64 32 16 7 -
+|14 6 12 6 64 32 20 0 -
+|0 6 9 6 64 32 22 7 -
+<entity/signs/hanging/crimson
+>block/crimson_hanging_sign 32 32
+|0 14 32 10 64 32 0 16 -
+|2 12 14 2 64 32 2 14 -
+|16 12 14 2 64 32 2 26 v
+|4 0 16 6 64 32 0 0 -
+|20 0 16 4 64 32 0 9 2
+|20 4 4 2 64 32 16 4 -
+|24 4 16 2 64 32 0 7 -
+|0 4 4 2 64 32 16 7 -
+|14 6 12 6 64 32 20 0 -
+|0 6 9 6 64 32 22 7 -
+<entity/signs/hanging/mangrove
+>block/mangrove_hanging_sign 32 32
+|0 14 32 10 64 32 0 16 -
+|2 12 14 2 64 32 2 14 -
+|16 12 14 2 64 32 2 26 v
+|4 0 16 6 64 32 0 0 -
+|20 0 16 4 64 32 0 9 2
+|20 4 4 2 64 32 16 4 -
+|24 4 16 2 64 32 0 7 -
+|0 4 4 2 64 32 16 7 -
+|14 6 12 6 64 32 20 0 -
+|0 6 9 6 64 32 22 7 -
+<entity/signs/hanging/pale_oak
+>block/pale_oak_hanging_sign 32 32
+|0 14 32 10 64 32 0 16 -
+|2 12 14 2 64 32 2 14 -
+|16 12 14 2 64 32 2 26 v
+|4 0 16 6 64 32 0 0 -
+|20 0 16 4 64 32 0 9 2
+|20 4 4 2 64 32 16 4 -
+|24 4 16 2 64 32 0 7 -
+|0 4 4 2 64 32 16 7 -
+|14 6 12 6 64 32 20 0 -
+|0 6 9 6 64 32 22 7 -
+<entity/signs/hanging/warped
+>block/warped_hanging_sign 32 32
+|0 14 32 10 64 32 0 16 -
+|2 12 14 2 64 32 2 14 -
+|16 12 14 2 64 32 2 26 v
+|4 0 16 6 64 32 0 0 -
+|20 0 16 4 64 32 0 9 2
+|20 4 4 2 64 32 16 4 -
+|24 4 16 2 64 32 0 7 -
+|0 4 4 2 64 32 16 7 -
+|14 6 12 6 64 32 20 0 -
+|0 6 9 6 64 32 22 7 -
+<entity/signs/hanging/bamboo
+>block/bamboo_hanging_sign 32 32
+|0 14 32 10 64 32 0 16 -
+|2 12 14 2 64 32 2 14 -
+|16 12 14 2 64 32 2 26 v
+|4 0 16 6 64 32 0 0 -
+|20 0 16 4 64 32 0 9 2
+|20 4 4 2 64 32 16 4 -
+|24 4 16 2 64 32 0 7 -
+|0 4 4 2 64 32 16 7 -
+|14 6 12 6 64 32 20 0 -
+|0 6 9 6 64 32 22 7 -
+<entity/signs/hanging/cherry
+>block/cherry_hanging_sign 32 32
+|0 14 32 10 64 32 0 16 -
+|2 12 14 2 64 32 2 14 -
+|16 12 14 2 64 32 2 26 v
+|4 0 16 6 64 32 0 0 -
+|20 0 16 4 64 32 0 9 2
+|20 4 4 2 64 32 16 4 -
+|24 4 16 2 64 32 0 7 -
+|0 4 4 2 64 32 16 7 -
+|14 6 12 6 64 32 20 0 -
+|0 6 9 6 64 32 22 7 -
+<entity/signs/hanging/dark_oak
+>block/dark_oak_hanging_sign 32 32
+|0 14 32 10 64 32 0 16 -
+|2 12 14 2 64 32 2 14 -
+|16 12 14 2 64 32 2 26 v
+|4 0 16 6 64 32 0 0 -
+|20 0 16 4 64 32 0 9 2
+|20 4 4 2 64 32 16 4 -
+|24 4 16 2 64 32 0 7 -
+|0 4 4 2 64 32 16 7 -
+|14 6 12 6 64 32 20 0 -
+|0 6 9 6 64 32 22 7 -
+<entity/signs/hanging/jungle
+>block/jungle_hanging_sign 32 32
+|0 14 32 10 64 32 0 16 -
+|2 12 14 2 64 32 2 14 -
+|16 12 14 2 64 32 2 26 v
+|4 0 16 6 64 32 0 0 -
+|20 0 16 4 64 32 0 9 2
+|20 4 4 2 64 32 16 4 -
+|24 4 16 2 64 32 0 7 -
+|0 4 4 2 64 32 16 7 -
+|14 6 12 6 64 32 20 0 -
+|0 6 9 6 64 32 22 7 -
+<entity/signs/hanging/oak
+>block/oak_hanging_sign 32 32
+|0 14 32 10 64 32 0 16 -
+|2 12 14 2 64 32 2 14 -
+|16 12 14 2 64 32 2 26 v
+|4 0 16 6 64 32 0 0 -
+|20 0 16 4 64 32 0 9 2
+|20 4 4 2 64 32 16 4 -
+|24 4 16 2 64 32 0 7 -
+|0 4 4 2 64 32 16 7 -
+|14 6 12 6 64 32 20 0 -
+|0 6 9 6 64 32 22 7 -
+<entity/signs/hanging/spruce
+>block/spruce_hanging_sign 32 32
+|0 14 32 10 64 32 0 16 -
+|2 12 14 2 64 32 2 14 -
+|16 12 14 2 64 32 2 26 v
+|4 0 16 6 64 32 0 0 -
+|20 0 16 4 64 32 0 9 2
+|20 4 4 2 64 32 16 4 -
+|24 4 16 2 64 32 0 7 -
+|0 4 4 2 64 32 16 7 -
+|14 6 12 6 64 32 20 0 -
+|0 6 9 6 64 32 22 7 -
+@2
+<entity/bed/red
+>blocks/bed_head_top 16 16
+|6 6 16 16 64 64 0 0 3h
+>blocks/bed_feet_top 16 16
+|6 28 16 16 64 64 0 0 3h
+>blocks/bed_head_end 16 16
+|6 0 16 6 64 64 0 7 2
+|56 21 3 3 64 64 0 13 h
+|53 21 3 3 64 64 0 13 -
+|59 9 3 3 64 64 13 13 h
+|50 9 3 3 64 64 13 13 -
+>blocks/bed_feet_end 16 16
+|22 22 16 6 64 64 0 7 v
+|56 3 3 3 64 64 0 13 h
+|53 3 3 3 64 64 0 13 -
+|59 15 3 3 64 64 13 13 h
+|50 15 3 3 64 64 13 13 -
+>blocks/bed_head_side 16 16
+|0 6 6 16 64 64 0 7 3h
+|22 6 6 16 64 64 0 7 1
+|56 9 3 3 64 64 13 13 -
+|56 6 3 3 64 64 13 13 -
+|56 18 3 3 64 64 13 13 -
+|59 21 3 3 64 64 13 13 h
+|53 9 3 3 64 64 13 13 h
+|50 21 3 3 64 64 13 13 -
+>blocks/bed_feet_side 16 16
+|0 28 6 16 64 64 0 7 3h
+|22 28 6 16 64 64 0 7 1
+|59 3 3 3 64 64 0 13 -
+|56 0 3 3 64 64 0 13 -
+|56 12 3 3 64 64 0 13 -
+|56 15 3 3 64 64 0 13 h
+|50 3 3 3 64 64 0 13 h
+|53 15 3 3 64 64 0 13 -
+@19
+<gui/sprites/container/horse/armor_slot
+gui/sprites/container/slot/horse_armor 1 1 16 16 18 18
+<gui/sprites/container/horse/llama_armor_slot
+gui/sprites/container/slot/llama_armor 1 1 16 16 18 18
+<gui/sprites/container/horse/saddle_slot
+gui/sprites/container/slot/saddle 1 1 16 16 18 18
+<gui/sprites/container/loom/banner_slot
+gui/sprites/container/slot/banner 0 0 1 1 1 1
+<gui/sprites/container/loom/dye_slot
+gui/sprites/container/slot/dye 0 0 1 1 1 1
+<gui/sprites/container/loom/pattern_slot
+gui/sprites/container/slot/banner_pattern 0 0 1 1 1 1
+@24
+<environment/moon_phases
+environment/celestial/moon/full_moon 0 0 1 1 4 2
+environment/celestial/moon/waning_gibbous 1 0 1 1 4 2
+environment/celestial/moon/third_quarter 2 0 1 1 4 2
+environment/celestial/moon/waning_crescent 3 0 1 1 4 2
+environment/celestial/moon/new_moon 0 1 1 1 4 2
+environment/celestial/moon/waxing_crescent 1 1 1 1 4 2
+environment/celestial/moon/first_quarter 2 1 1 1 4 2
+environment/celestial/moon/waxing_gibbous 3 1 1 1 4 2
+@26
+<entity/bed/black
+>block/bed_down 16 16
+|28 28 16 16 64 64 0 0 2
+|28 6 16 16 64 64 0 0 2
+>block/bed_head_north 16 16
+|6 0 16 6 64 64 0 7 2
+|53 21 3 3 64 64 0 13 -
+|56 21 3 3 64 64 3 13 -
+|59 9 3 3 64 64 10 13 -
+|50 9 3 3 64 64 13 13 -
+<entity/bed/blue
+>block/bed_down 16 16
+|28 28 16 16 64 64 0 0 2
+|28 6 16 16 64 64 0 0 2
+>block/bed_head_north 16 16
+|6 0 16 6 64 64 0 7 2
+|53 21 3 3 64 64 0 13 -
+|56 21 3 3 64 64 3 13 -
+|59 9 3 3 64 64 10 13 -
+|50 9 3 3 64 64 13 13 -
+<entity/bed/brown
+>block/bed_down 16 16
+|28 28 16 16 64 64 0 0 2
+|28 6 16 16 64 64 0 0 2
+>block/bed_head_north 16 16
+|6 0 16 6 64 64 0 7 2
+|53 21 3 3 64 64 0 13 -
+|56 21 3 3 64 64 3 13 -
+|59 9 3 3 64 64 10 13 -
+|50 9 3 3 64 64 13 13 -
+<entity/bed/cyan
+>block/bed_down 16 16
+|28 28 16 16 64 64 0 0 2
+|28 6 16 16 64 64 0 0 2
+>block/bed_head_north 16 16
+|6 0 16 6 64 64 0 7 2
+|53 21 3 3 64 64 0 13 -
+|56 21 3 3 64 64 3 13 -
+|59 9 3 3 64 64 10 13 -
+|50 9 3 3 64 64 13 13 -
+<entity/bed/gray
+>block/bed_down 16 16
+|28 28 16 16 64 64 0 0 2
+|28 6 16 16 64 64 0 0 2
+>block/bed_head_north 16 16
+|6 0 16 6 64 64 0 7 2
+|53 21 3 3 64 64 0 13 -
+|56 21 3 3 64 64 3 13 -
+|59 9 3 3 64 64 10 13 -
+|50 9 3 3 64 64 13 13 -
+<entity/bed/green
+>block/bed_down 16 16
+|28 28 16 16 64 64 0 0 2
+|28 6 16 16 64 64 0 0 2
+>block/bed_head_north 16 16
+|6 0 16 6 64 64 0 7 2
+|53 21 3 3 64 64 0 13 -
+|56 21 3 3 64 64 3 13 -
+|59 9 3 3 64 64 10 13 -
+|50 9 3 3 64 64 13 13 -
+<entity/bed/light_blue
+>block/bed_down 16 16
+|28 28 16 16 64 64 0 0 2
+|28 6 16 16 64 64 0 0 2
+>block/bed_head_north 16 16
+|6 0 16 6 64 64 0 7 2
+|53 21 3 3 64 64 0 13 -
+|56 21 3 3 64 64 3 13 -
+|59 9 3 3 64 64 10 13 -
+|50 9 3 3 64 64 13 13 -
+<entity/bed/light_gray
+>block/bed_down 16 16
+|28 28 16 16 64 64 0 0 2
+|28 6 16 16 64 64 0 0 2
+>block/bed_head_north 16 16
+|6 0 16 6 64 64 0 7 2
+|53 21 3 3 64 64 0 13 -
+|56 21 3 3 64 64 3 13 -
+|59 9 3 3 64 64 10 13 -
+|50 9 3 3 64 64 13 13 -
+<entity/bed/lime
+>block/bed_down 16 16
+|28 28 16 16 64 64 0 0 2
+|28 6 16 16 64 64 0 0 2
+>block/bed_head_north 16 16
+|6 0 16 6 64 64 0 7 2
+|53 21 3 3 64 64 0 13 -
+|56 21 3 3 64 64 3 13 -
+|59 9 3 3 64 64 10 13 -
+|50 9 3 3 64 64 13 13 -
+<entity/bed/magenta
+>block/bed_down 16 16
+|28 28 16 16 64 64 0 0 2
+|28 6 16 16 64 64 0 0 2
+>block/bed_head_north 16 16
+|6 0 16 6 64 64 0 7 2
+|53 21 3 3 64 64 0 13 -
+|56 21 3 3 64 64 3 13 -
+|59 9 3 3 64 64 10 13 -
+|50 9 3 3 64 64 13 13 -
+<entity/bed/orange
+>block/bed_down 16 16
+|28 28 16 16 64 64 0 0 2
+|28 6 16 16 64 64 0 0 2
+>block/bed_head_north 16 16
+|6 0 16 6 64 64 0 7 2
+|53 21 3 3 64 64 0 13 -
+|56 21 3 3 64 64 3 13 -
+|59 9 3 3 64 64 10 13 -
+|50 9 3 3 64 64 13 13 -
+<entity/bed/pink
+>block/bed_down 16 16
+|28 28 16 16 64 64 0 0 2
+|28 6 16 16 64 64 0 0 2
+>block/bed_head_north 16 16
+|6 0 16 6 64 64 0 7 2
+|53 21 3 3 64 64 0 13 -
+|56 21 3 3 64 64 3 13 -
+|59 9 3 3 64 64 10 13 -
+|50 9 3 3 64 64 13 13 -
+<entity/bed/purple
+>block/bed_down 16 16
+|28 28 16 16 64 64 0 0 2
+|28 6 16 16 64 64 0 0 2
+>block/bed_head_north 16 16
+|6 0 16 6 64 64 0 7 2
+|53 21 3 3 64 64 0 13 -
+|56 21 3 3 64 64 3 13 -
+|59 9 3 3 64 64 10 13 -
+|50 9 3 3 64 64 13 13 -
+<entity/bed/red
+>block/bed_down 16 16
+|28 28 16 16 64 64 0 0 2
+|28 6 16 16 64 64 0 0 2
+>block/bed_head_north 16 16
+|6 0 16 6 64 64 0 7 2
+|53 21 3 3 64 64 0 13 -
+|56 21 3 3 64 64 3 13 -
+|59 9 3 3 64 64 10 13 -
+|50 9 3 3 64 64 13 13 -
+<entity/bed/white
+>block/bed_down 16 16
+|28 28 16 16 64 64 0 0 2
+|28 6 16 16 64 64 0 0 2
+>block/bed_head_north 16 16
+|6 0 16 6 64 64 0 7 2
+|53 21 3 3 64 64 0 13 -
+|56 21 3 3 64 64 3 13 -
+|59 9 3 3 64 64 10 13 -
+|50 9 3 3 64 64 13 13 -
+<entity/bed/yellow
+>block/bed_down 16 16
+|28 28 16 16 64 64 0 0 2
+|28 6 16 16 64 64 0 0 2
+>block/bed_head_north 16 16
+|6 0 16 6 64 64 0 7 2
+|53 21 3 3 64 64 0 13 -
+|56 21 3 3 64 64 3 13 -
+|59 9 3 3 64 64 10 13 -
+|50 9 3 3 64 64 13 13 -

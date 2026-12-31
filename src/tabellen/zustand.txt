@@ -1,0 +1,295 @@
+brick_block bricks
+chiseled_brick_monster_egg infested_chiseled_stone_bricks
+cobblestone_monster_egg infested_cobblestone
+cracked_brick_monster_egg infested_cracked_stone_bricks
+mossy_brick_monster_egg infested_mossy_stone_bricks
+stone_brick_monster_egg infested_stone_bricks
+stone_monster_egg infested_stone
+chiseled_stonebrick chiseled_stone_bricks
+cracked_stonebrick cracked_stone_bricks
+mossy_stonebrick mossy_stone_bricks
+stonebrick stone_bricks
+end_bricks end_stone_bricks
+hardened_clay terracotta
+houstonia azure_bluet
+magma magma_block
+melon_block melon
+mob_spawner spawner
+nether_brick nether_bricks
+red_nether_brick red_nether_bricks
+noteblock note_block
+quartz_ore nether_quartz_ore
+reeds sugar_cane
+slime slime_block
+smooth_andesite polished_andesite
+smooth_diorite polished_diorite
+smooth_granite polished_granite
+snow snow_block
+snow_layer snow
+smooth_sandstone cut_sandstone
+smooth_red_sandstone cut_red_sandstone
+tall_grass grass
+waterlily lily_pad
+web cobweb
+quartz_column quartz_pillar
+portal nether_portal
+pumpkin carved_pumpkin
+lit_pumpkin jack_o_lantern
+golden_rail powered_rail
+grass grass_block
+stone_stairs cobblestone_stairs
+trapdoor oak_trapdoor
+fence oak_fence
+fence_gate oak_fence_gate
+wooden_door oak_door
+wooden_pressure_plate oak_pressure_plate
+double_fern large_fern
+double_grass tall_grass
+double_rose rose_bush
+paeonia peony
+syringa lilac
+furnace furnace[lit=false]
+lit_furnace furnace[lit=true]
+redstone_lamp redstone_lamp[lit=false]
+lit_redstone_lamp redstone_lamp[lit=true]
+redstone_ore redstone_ore[lit=false]
+lit_redstone_ore redstone_ore[lit=true]
+powered_repeater repeater[powered=true]
+unpowered_repeater repeater[powered=false]
+unpowered_comparator comparator
+powered_comparator comparator
+item_frame[normal] item_frame[map=false]
+item_frame[map] item_frame[map=true]
+sponge[wet=false] sponge
+sponge[wet=true] wet_sponge
+torch[facing=up] torch
+torch[facing=*] wall_torch[facing=*]
+redstone_torch[facing=up] redstone_torch[lit=true]
+redstone_torch[facing=*] redstone_wall_torch[facing=*,lit=true]
+unlit_redstone_torch[facing=up] redstone_torch[lit=false]
+unlit_redstone_torch[facing=*] redstone_wall_torch[facing=*,lit=false]
+melon_stem[facing=up] melon_stem
+melon_stem[age=7,facing=*] attached_melon_stem[facing=*]
+pumpkin_stem[facing=up] pumpkin_stem
+pumpkin_stem[age=7,facing=*] attached_pumpkin_stem[facing=*]
+anvil[damage=0] anvil
+anvil[damage=1] chipped_anvil
+anvil[damage=2] damaged_anvil
+lever[facing=down_x] lever[face=ceiling,facing=west]
+lever[facing=down_x] lever[face=ceiling,facing=east] 180
+lever[facing=down_z] lever[face=ceiling,facing=north]
+lever[facing=down_z] lever[face=ceiling,facing=south] 180
+lever[facing=up_x] lever[face=floor,facing=west]
+lever[facing=up_x] lever[face=floor,facing=east] 180
+lever[facing=up_z] lever[face=floor,facing=north]
+lever[facing=up_z] lever[face=floor,facing=south] 180
+lever[facing=*] lever[face=wall,facing=*]
+purpur_slab[half=bottom,variant=default] purpur_slab[type=bottom]
+purpur_slab[half=top,variant=default] purpur_slab[type=top]
+purpur_double_slab[variant=default] purpur_slab[type=double]
+wood_old_slab[half=bottom] petrified_oak_slab[type=bottom]
+wood_old_slab[half=top] petrified_oak_slab[type=top]
+wood_old_double_slab petrified_oak_slab[type=double]
+flower_pot[contents=empty] flower_pot
+flower_pot[contents=rose] potted_poppy
+flower_pot[contents=houstonia] potted_azure_bluet
+flower_pot[contents=mushroom_brown] potted_brown_mushroom
+flower_pot[contents=mushroom_red] potted_red_mushroom
+silver_stained_hardened_clay light_gray_terracotta
+flower_pot[contents=oak_sapling] potted_oak_sapling
+flower_pot[contents=spruce_sapling] potted_spruce_sapling
+flower_pot[contents=birch_sapling] potted_birch_sapling
+flower_pot[contents=jungle_sapling] potted_jungle_sapling
+flower_pot[contents=acacia_sapling] potted_acacia_sapling
+flower_pot[contents=dark_oak_sapling] potted_dark_oak_sapling
+flower_pot[contents=allium] potted_allium
+flower_pot[contents=blue_orchid] potted_blue_orchid
+flower_pot[contents=cactus] potted_cactus
+flower_pot[contents=dandelion] potted_dandelion
+flower_pot[contents=dead_bush] potted_dead_bush
+flower_pot[contents=fern] potted_fern
+flower_pot[contents=orange_tulip] potted_orange_tulip
+flower_pot[contents=oxeye_daisy] potted_oxeye_daisy
+flower_pot[contents=pink_tulip] potted_pink_tulip
+flower_pot[contents=red_tulip] potted_red_tulip
+flower_pot[contents=white_tulip] potted_white_tulip
+brick_slab[half=bottom] brick_slab[type=bottom]
+brick_slab[half=top] brick_slab[type=top]
+cobblestone_slab[half=bottom] cobblestone_slab[type=bottom]
+cobblestone_slab[half=top] cobblestone_slab[type=top]
+nether_brick_slab[half=bottom] nether_brick_slab[type=bottom]
+nether_brick_slab[half=top] nether_brick_slab[type=top]
+quartz_slab[half=bottom] quartz_slab[type=bottom]
+quartz_slab[half=top] quartz_slab[type=top]
+red_sandstone_slab[half=bottom] red_sandstone_slab[type=bottom]
+red_sandstone_slab[half=top] red_sandstone_slab[type=top]
+sandstone_slab[half=bottom] sandstone_slab[type=bottom]
+sandstone_slab[half=top] sandstone_slab[type=top]
+stone_brick_slab[half=bottom] stone_brick_slab[type=bottom]
+stone_brick_slab[half=top] stone_brick_slab[type=top]
+stone_slab[half=bottom] stone_slab[type=bottom]
+stone_slab[half=top] stone_slab[type=top]
+oak_slab[half=bottom] oak_slab[type=bottom]
+oak_slab[half=top] oak_slab[type=top]
+spruce_slab[half=bottom] spruce_slab[type=bottom]
+spruce_slab[half=top] spruce_slab[type=top]
+birch_slab[half=bottom] birch_slab[type=bottom]
+birch_slab[half=top] birch_slab[type=top]
+jungle_slab[half=bottom] jungle_slab[type=bottom]
+jungle_slab[half=top] jungle_slab[type=top]
+acacia_slab[half=bottom] acacia_slab[type=bottom]
+acacia_slab[half=top] acacia_slab[type=top]
+dark_oak_slab[half=bottom] dark_oak_slab[type=bottom]
+dark_oak_slab[half=top] dark_oak_slab[type=top]
+brick_double_slab brick_slab[type=double]
+cobblestone_double_slab cobblestone_slab[type=double]
+nether_brick_double_slab nether_brick_slab[type=double]
+quartz_double_slab quartz_slab[type=double]
+red_sandstone_double_slab red_sandstone_slab[type=double]
+sandstone_double_slab sandstone_slab[type=double]
+stone_brick_double_slab stone_brick_slab[type=double]
+stone_double_slab stone_slab[type=double]
+oak_double_slab oak_slab[type=double]
+spruce_double_slab spruce_slab[type=double]
+birch_double_slab birch_slab[type=double]
+jungle_double_slab jungle_slab[type=double]
+acacia_double_slab acacia_slab[type=double]
+dark_oak_double_slab dark_oak_slab[type=double]
+oak_log[axis=none] oak_wood
+oak_log[axis=*] oak_log[axis=*]
+spruce_log[axis=none] spruce_wood
+spruce_log[axis=*] spruce_log[axis=*]
+birch_log[axis=none] birch_wood
+birch_log[axis=*] birch_log[axis=*]
+jungle_log[axis=none] jungle_wood
+jungle_log[axis=*] jungle_log[axis=*]
+acacia_log[axis=none] acacia_wood
+acacia_log[axis=*] acacia_log[axis=*]
+dark_oak_log[axis=none] dark_oak_wood
+dark_oak_log[axis=*] dark_oak_log[axis=*]
+oak_sapling[stage=0] oak_sapling
+spruce_sapling[stage=0] spruce_sapling
+birch_sapling[stage=0] birch_sapling
+jungle_sapling[stage=0] jungle_sapling
+acacia_sapling[stage=0] acacia_sapling
+dark_oak_sapling[stage=0] dark_oak_sapling
+white_stained_hardened_clay white_terracotta
+orange_stained_hardened_clay orange_terracotta
+magenta_stained_hardened_clay magenta_terracotta
+light_blue_stained_hardened_clay light_blue_terracotta
+yellow_stained_hardened_clay yellow_terracotta
+lime_stained_hardened_clay lime_terracotta
+pink_stained_hardened_clay pink_terracotta
+gray_stained_hardened_clay gray_terracotta
+cyan_stained_hardened_clay cyan_terracotta
+purple_stained_hardened_clay purple_terracotta
+blue_stained_hardened_clay blue_terracotta
+brown_stained_hardened_clay brown_terracotta
+green_stained_hardened_clay green_terracotta
+red_stained_hardened_clay red_terracotta
+black_stained_hardened_clay black_terracotta
+silver_carpet light_gray_carpet
+silver_concrete light_gray_concrete
+silver_concrete_powder light_gray_concrete_powder
+silver_glazed_terracotta light_gray_glazed_terracotta
+silver_stained_glass light_gray_stained_glass
+silver_stained_glass_pane light_gray_stained_glass_pane
+silver_wool light_gray_wool
+stone_button[facing=up] stone_button[face=floor,facing=north]
+stone_button[facing=up] stone_button[face=floor,facing=east] 90
+stone_button[facing=up] stone_button[face=floor,facing=south] 180
+stone_button[facing=up] stone_button[face=floor,facing=west] 270
+stone_button[facing=down] stone_button[face=ceiling,facing=south]
+stone_button[facing=down] stone_button[face=ceiling,facing=west] 90
+stone_button[facing=down] stone_button[face=ceiling,facing=north] 180
+stone_button[facing=down] stone_button[face=ceiling,facing=east] 270
+stone_button[facing=*] stone_button[face=wall,facing=*]
+wooden_button[facing=up] oak_button[face=floor,facing=north]
+wooden_button[facing=up] oak_button[face=floor,facing=east] 90
+wooden_button[facing=up] oak_button[face=floor,facing=south] 180
+wooden_button[facing=up] oak_button[face=floor,facing=west] 270
+wooden_button[facing=down] oak_button[face=ceiling,facing=south]
+wooden_button[facing=down] oak_button[face=ceiling,facing=west] 90
+wooden_button[facing=down] oak_button[face=ceiling,facing=north] 180
+wooden_button[facing=down] oak_button[face=ceiling,facing=east] 270
+wooden_button[facing=*] oak_button[face=wall,facing=*]
+daylight_detector[power=0] daylight_detector[inverted=false]
+daylight_detector[power=1] daylight_detector[inverted=false]
+daylight_detector[power=2] daylight_detector[inverted=false]
+daylight_detector[power=3] daylight_detector[inverted=false]
+daylight_detector[power=4] daylight_detector[inverted=false]
+daylight_detector[power=5] daylight_detector[inverted=false]
+daylight_detector[power=6] daylight_detector[inverted=false]
+daylight_detector[power=7] daylight_detector[inverted=false]
+daylight_detector[power=8] daylight_detector[inverted=false]
+daylight_detector[power=9] daylight_detector[inverted=false]
+daylight_detector[power=10] daylight_detector[inverted=false]
+daylight_detector[power=11] daylight_detector[inverted=false]
+daylight_detector[power=12] daylight_detector[inverted=false]
+daylight_detector[power=13] daylight_detector[inverted=false]
+daylight_detector[power=14] daylight_detector[inverted=false]
+daylight_detector[power=15] daylight_detector[inverted=false]
+daylight_detector_inverted[power=0] daylight_detector[inverted=true]
+daylight_detector_inverted[power=1] daylight_detector[inverted=true]
+daylight_detector_inverted[power=2] daylight_detector[inverted=true]
+daylight_detector_inverted[power=3] daylight_detector[inverted=true]
+daylight_detector_inverted[power=4] daylight_detector[inverted=true]
+daylight_detector_inverted[power=5] daylight_detector[inverted=true]
+daylight_detector_inverted[power=6] daylight_detector[inverted=true]
+daylight_detector_inverted[power=7] daylight_detector[inverted=true]
+daylight_detector_inverted[power=8] daylight_detector[inverted=true]
+daylight_detector_inverted[power=9] daylight_detector[inverted=true]
+daylight_detector_inverted[power=10] daylight_detector[inverted=true]
+daylight_detector_inverted[power=11] daylight_detector[inverted=true]
+daylight_detector_inverted[power=12] daylight_detector[inverted=true]
+daylight_detector_inverted[power=13] daylight_detector[inverted=true]
+daylight_detector_inverted[power=14] daylight_detector[inverted=true]
+daylight_detector_inverted[power=15] daylight_detector[inverted=true]
+* facing=east/north/south/west,half=lower/upper,hinge=left/right,open=false/true acacia_door birch_door dark_oak_door iron_door jungle_door spruce_door wooden_door
+* facing=east/north/south/west,in_wall=false/true,open=false/true acacia_fence_gate birch_fence_gate dark_oak_fence_gate fence_gate jungle_fence_gate spruce_fence_gate
+* axis=none/x/y/z acacia_log birch_log dark_oak_log jungle_log oak_log spruce_log
+* stage=0/1 acacia_sapling birch_sapling dark_oak_sapling jungle_sapling oak_sapling spruce_sapling
+* half=bottom/top acacia_slab birch_slab brick_slab cobblestone_slab dark_oak_slab jungle_slab nether_brick_slab oak_slab quartz_slab red_sandstone_slab sandstone_slab spruce_slab stone_brick_slab stone_slab wood_old_slab
+* facing=east/north/south/west,half=bottom/top,shape=inner_left/inner_right/outer_left/outer_right/straight acacia_stairs birch_stairs brick_stairs dark_oak_stairs jungle_stairs nether_brick_stairs oak_stairs purpur_stairs quartz_stairs red_sandstone_stairs sandstone_stairs spruce_stairs stone_brick_stairs stone_stairs
+* powered=false/true,shape=ascending_east/ascending_north/ascending_south/ascending_west/east_west/north_south activator_rail detector_rail golden_rail
+* damage=0/1/2,facing=east/north/south/west anvil
+* age=0/1/2/3 beetroots frosted_ice nether_wart
+* facing=east/north/south/west black_glazed_terracotta blue_glazed_terracotta brown_glazed_terracotta cyan_glazed_terracotta furnace gray_glazed_terracotta green_glazed_terracotta ladder light_blue_glazed_terracotta lime_glazed_terracotta lit_furnace lit_pumpkin magenta_glazed_terracotta orange_glazed_terracotta pink_glazed_terracotta pumpkin purple_glazed_terracotta red_glazed_terracotta silver_glazed_terracotta white_glazed_terracotta yellow_glazed_terracotta
+* axis=x/y/z bone_block hay_block purpur_pillar quartz_column
+= all|normal brick_double_slab cobblestone_double_slab nether_brick_double_slab quartz_double_slab red_sandstone_double_slab sandstone_double_slab stone_brick_double_slab stone_double_slab wood_old_double_slab
+* variant=all_inside/all_outside/all_stem/center/east/north/north_east/north_west/south/south_east/south_west/stem/west brown_mushroom_block red_mushroom_block
+* bites=0/1/2/3/4/5/6 cake
+* age=0/1/2/3/4/5/6/7 carrots potatoes wheat
+* level=0/1/2/3 cauldron
+* conditional=false/true,facing=down/east/north/south/up/west chain_command_block command_block repeating_command_block
+* age=0/1/2/3/4/5 chorus_flower
+* age=0/1/2,facing=east/north/south/west cocoa
+* power=0/1/10/11/12/13/14/15/2/3/4/5/6/7/8/9 daylight_detector daylight_detector_inverted heavy_weighted_pressure_plate light_weighted_pressure_plate
+* facing=down/east/north/south/up/west dispenser dropper end_rod
+* half=lower/upper double_fern double_grass double_rose paeonia sunflower syringa
+* eye=false/true,facing=east/north/south/west end_portal_frame
+* moisture=0/1/2/3/4/5/6/7 farmland
+* contents=acacia_sapling/allium/birch_sapling/blue_orchid/cactus/dandelion/dark_oak_sapling/dead_bush/empty/fern/houstonia/jungle_sapling/mushroom_brown/mushroom_red/oak_sapling/orange_tulip/oxeye_daisy/pink_tulip/red_tulip/rose/spruce_sapling/white_tulip flower_pot
+* snowy=false/true grass mycelium podzol
+* facing=down/east/north/south/west hopper
+* facing=east/north/south/west,half=bottom/top,open=false/true iron_trapdoor trapdoor
+= map|normal item_frame
+* facing=down_x/down_z/east/north/south/up_x/up_z/west,powered=false/true lever
+= age=0,facing=up|age=1,facing=up|age=2,facing=up|age=3,facing=up|age=4,facing=up|age=5,facing=up|age=6,facing=up|age=7,facing=up|facing=east|facing=north|facing=south|facing=west melon_stem pumpkin_stem
+* facing=down/east/north/south/up/west,powered=false/true observer stone_button wooden_button
+* extended=false/true,facing=down/east/north/south/up/west piston sticky_piston
+* facing=down/east/north/south/up/west,short=false/true,type=normal/sticky piston_head
+* axis=x/z portal
+* facing=east/north/south/west,mode=compare/subtract,powered=false/true powered_comparator unpowered_comparator
+* delay=1/2/3/4,facing=east/north/south/west,locked=false/true powered_repeater unpowered_repeater
+* variant=default purpur_double_slab
+* half=bottom/top,variant=default purpur_slab
+* shape=ascending_east/ascending_north/ascending_south/ascending_west/east_west/north_east/north_south/north_west/south_east/south_west rail
+* facing=east/north/south/up/west redstone_torch torch unlit_redstone_torch
+* layers=1/2/3/4/5/6/7/8 snow_layer
+* wet=false/true sponge
+* powered=false/true stone_pressure_plate wooden_pressure_plate
+* mode=corner/data/load/save structure_block
+* attached=false/true,east=false/true,north=false/true,south=false/true,west=false/true tripwire
+* attached=false/true,facing=east/north/south/west,powered=false/true tripwire_hook
+* east=false/true,north=false/true,south=false/true,up=false/true,west=false/true vine

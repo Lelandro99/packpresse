@@ -1,8 +1,8 @@
 [package]
 name = "packpresse"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
-description = "Macht Minecraft-Resource-Packs kleiner, ohne einen Bildpunkt zu ändern, und findet Fehler darin"
+description = "Wandelt Minecraft-Resource-Packs in andere Spielversionen um, macht sie kleiner und findet Fehler darin"
 license = "MIT"
 repository = "https://github.com/Lelandro99/packpresse"
 

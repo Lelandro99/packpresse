@@ -64,6 +64,9 @@ a { color: var(--gruen); text-underline-offset: .2em; }
 }
 .ablage strong { font-size: 1.45rem; line-height: 1.25; overflow-wrap: anywhere; }
 .ablage span { color: var(--leise); }
+.vorschau { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin-bottom: .8rem; }
+/* Animierte Texturen sind hohe Streifen, gezeigt wird das oberste Bild. */
+.vorschau img { width: 2.5rem; height: 2.5rem; object-fit: cover; object-position: top; image-rendering: pixelated; }
 .presse[data-zustand="drueber"] .ablage, .ablage:hover { border-color: var(--gruen); }
 .presse[data-zustand="drueber"] .ablage { background: var(--gruen-hell); }
 .presse[data-zustand="arbeitet"] .ablage { cursor: progress; }
@@ -86,6 +89,14 @@ progress { width: min(20rem, 100%); height: .6rem; margin-top: .75rem; accent-co
 .downloads a:hover, button:hover { filter: brightness(1.1); }
 .downloads span { font-weight: 400; font-variant-numeric: tabular-nums; }
 button { justify-content: center; margin-top: 1.25rem; }
+button.zweitrangig { margin: -1rem 0 2rem; background: none; border: 2px solid var(--gruen); color: var(--gruen); }
+button.klein { display: inline; width: auto; margin: 0; padding: 0; background: none; color: var(--gruen); font-weight: 400; text-decoration: underline; text-underline-offset: .2em; }
+.downloads li > p { margin: .3rem 0 .5rem; color: var(--leise); }
+.umbau { margin-bottom: .5rem; }
+.umbau summary { font-weight: 400; color: var(--leise); }
+.umbau ul { margin: .2rem 0 .8rem; padding-left: 1.2rem; }
+.umbau li { overflow-wrap: anywhere; }
+.umbau p { margin: .2rem 0; }
 button:disabled { opacity: .5; cursor: progress; }
 
 .gruppe { margin-top: 1rem; }
@@ -110,6 +121,15 @@ legend { font-weight: 650; padding: 0; }
 .versionen label:has(:checked) { background: var(--gruen); border-color: var(--gruen); color: var(--auf-gruen); }
 .versionen label:has(:focus-visible) { outline: 3px solid var(--gruen); outline-offset: 2px; }
 .versionen input { position: absolute; opacity: 0; inset: 0; cursor: pointer; margin: 0; }
+.versionen label.quelle { border-color: var(--holz); box-shadow: inset 0 -.2rem var(--holz); }
+.mehr { margin-top: 1rem; }
+.mehr p { margin: .2rem 0 .7rem; color: var(--leise); max-width: 38rem; }
+.mehr code { font: .9em Consolas, ui-monospace, monospace; overflow-wrap: anywhere; }
+.auswahl, .zeile { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .8rem; margin: .5rem 0; font-weight: 650; }
+.auswahl input, .zeile select { font: inherit; font-weight: 400; max-width: 100%; color: var(--tinte); }
+.zeile select { padding: .3rem .5rem; background: var(--flaeche); border: 1px solid var(--linie); }
+.originale { margin: .5rem 0; padding: 0; list-style: none; }
+.originale [data-fehler] { color: var(--rot); }
 .schalter { display: grid; grid-template-columns: auto 1fr; gap: .75rem; padding: .6rem 0; cursor: pointer; }
 .schalter input { width: 1.2rem; height: 1.2rem; margin: .2rem 0 0; accent-color: var(--gruen); }
 .schalter span { color: var(--leise); }

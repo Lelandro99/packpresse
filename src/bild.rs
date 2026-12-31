@@ -17,6 +17,7 @@ const WENIGE_FILTER_AB: usize = 4 * 1024 * 1024;
 
 const SIGNATUR: [u8; 8] = [0x89, b'P', b'N', b'G', 0x0D, 0x0A, 0x1A, 0x0A];
 
+#[derive(Clone)]
 pub struct Bild {
     pub breite: u32,
     pub hoehe: u32,
@@ -321,6 +322,39 @@ fn nebenkosten(k: &Kandidat) -> usize {
         }
 }
 
+/// Schreibt ein Bild in der kleinsten gefundenen Form.
+pub fn packen(b: &Bild, gruendlich: bool) -> Result<Vec<u8>, String> {
+    let mut kandidaten = vec![mit_vollfarbe(b)];
+    kandidaten.extend(mit_palette(b, false));
+    kandidaten.extend(mit_palette(b, true));
+
+    let mut bestes: Option<(usize, usize, Vec<u8>, Vec<u8>)> = None;
+    for (n, k) in kandidaten.iter().enumerate() {
+        let arten: &[u8] = match (k.roh.len() > WENIGE_FILTER_AB, k.farbtyp) {
+            (true, 3) => &[0],
+            (true, _) => &[4, 5],
+            _ => &[0, 1, 2, 3, 4, 5],
+        };
+        for &art in arten {
+            let gefiltert = filtern(k, art);
+            let gepackt = zlib(&gefiltert);
+            let groesse = gepackt.len() + nebenkosten(k);
+            if bestes.as_ref().is_none_or(|(g, ..)| groesse < *g) {
+                bestes = Some((groesse, n, gefiltert, gepackt));
+            }
+        }
+    }
+    let (_, n, gefiltert, mut gepackt) = bestes.ok_or("leeres Bild")?;
+    if gruendlich
+        && gefiltert.len() <= GRUENDLICH_BIS
+        && let Some(z) = zlib_gruendlich(&gefiltert)
+        && z.len() < gepackt.len()
+    {
+        gepackt = z;
+    }
+    Ok(schreiben(b, &kandidaten[n], &gepackt))
+}
+
 /// `graustufen_ok`: Alte Spielversionen stellen Graustufenbilder heller dar.
 /// Damit sich dort nichts verändert, bleiben sie bei `false` unberührt.
 pub fn verkleinern(
@@ -348,35 +382,7 @@ pub fn verkleinern(
             belassen: Some("Graustufen"),
         });
     }
-    let mut kandidaten = vec![mit_vollfarbe(&b)];
-    kandidaten.extend(mit_palette(&b, false));
-    kandidaten.extend(mit_palette(&b, true));
-
-    let mut bestes: Option<(usize, usize, Vec<u8>, Vec<u8>)> = None;
-    for (n, k) in kandidaten.iter().enumerate() {
-        let arten: &[u8] = match (k.roh.len() > WENIGE_FILTER_AB, k.farbtyp) {
-            (true, 3) => &[0],
-            (true, _) => &[4, 5],
-            _ => &[0, 1, 2, 3, 4, 5],
-        };
-        for &art in arten {
-            let gefiltert = filtern(k, art);
-            let gepackt = zlib(&gefiltert);
-            let groesse = gepackt.len() + nebenkosten(k);
-            if bestes.as_ref().is_none_or(|(g, ..)| groesse < *g) {
-                bestes = Some((groesse, n, gefiltert, gepackt));
-            }
-        }
-    }
-    let (_, n, gefiltert, mut gepackt) = bestes.ok_or("leeres Bild")?;
-    if gruendlich
-        && gefiltert.len() <= GRUENDLICH_BIS
-        && let Some(z) = zlib_gruendlich(&gefiltert)
-        && z.len() < gepackt.len()
-    {
-        gepackt = z;
-    }
-    let neu = schreiben(&b, &kandidaten[n], &gepackt);
+    let neu = packen(&b, gruendlich)?;
     if neu.len() >= daten.len() {
         return Ok(Ergebnis {
             breite,

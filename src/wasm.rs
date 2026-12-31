@@ -4,13 +4,16 @@
 //! die Ergebnisse über `pp_zeiger` und `pp_laenge` abholen. Ergebnis 0 ist
 //! immer der Bericht als JSON, danach folgen die fertigen ZIP-Dateien.
 
-use crate::paket::{Optionen, pressen};
-use crate::versionen::VERSIONEN;
+use crate::paket::{Optionen, ansehen, original_lesen, pressen};
+use crate::umwandeln::Dateien;
+use crate::versionen::{VERSIONEN, label};
 use serde_json::{Value, json};
 use std::cell::RefCell;
+use std::collections::HashMap;
 
 thread_local! {
     static EINGABEN: RefCell<Vec<Vec<u8>>> = const { RefCell::new(Vec::new()) };
+    static ORIGINALE: RefCell<HashMap<usize, Dateien>> = RefCell::new(HashMap::new());
     static ERGEBNISSE: RefCell<Vec<Vec<u8>>> = const { RefCell::new(Vec::new()) };
 }
 
@@ -35,17 +38,51 @@ fn ablegen(ergebnisse: Vec<Vec<u8>>) -> u32 {
     anzahl
 }
 
+fn fehler(text: &str) -> u32 {
+    ablegen(vec![json!({"fehler": text}).to_string().into_bytes()])
+}
+
+/// Erwartet eine Original-Spieldatei und merkt sich ihre Texturen für spätere Umwandlungen.
+/// Ergebnis 0 nennt die Stufe oder einen Fehler.
+#[unsafe(no_mangle)]
+pub extern "C" fn pp_original() -> u32 {
+    let Some(jar) = EINGABEN.take().pop() else {
+        return fehler("Es kamen keine Daten an.");
+    };
+    match original_lesen(&jar) {
+        Ok((stufe, dateien)) => {
+            ORIGINALE.with_borrow_mut(|o| o.insert(stufe, dateien));
+            let antwort = json!({"stufe": stufe, "label": label(stufe)});
+            ablegen(vec![antwort.to_string().into_bytes()])
+        }
+        Err(f) => fehler(&f),
+    }
+}
+
+/// Erwartet ein Pack und nennt als Ergebnis 0 die erkannte Stufe. Danach folgen Bilder daraus.
+#[unsafe(no_mangle)]
+pub extern "C" fn pp_ansehen() -> u32 {
+    let Some(zip) = EINGABEN.take().pop() else {
+        return fehler("Es kamen keine Daten an.");
+    };
+    match ansehen(&zip) {
+        Ok((stufe, bilder)) => {
+            let antwort = json!({"stufe": stufe, "label": stufe.map(label)});
+            let mut alle = vec![antwort.to_string().into_bytes()];
+            alle.extend(bilder);
+            ablegen(alle)
+        }
+        Err(f) => fehler(&f),
+    }
+}
+
 /// Erwartet zwei Eingaben: die ZIP-Datei und die Einstellungen als JSON.
 /// Liefert die Zahl der Ergebnisse.
 #[unsafe(no_mangle)]
 pub extern "C" fn pp_pressen() -> u32 {
     let mut eingaben = EINGABEN.take();
     let (Some(einstellungen), Some(zip)) = (eingaben.pop(), eingaben.pop()) else {
-        return ablegen(vec![
-            json!({"fehler": "Es kamen keine Daten an."})
-                .to_string()
-                .into_bytes(),
-        ]);
+        return fehler("Es kamen keine Daten an.");
     };
     let e: Value = serde_json::from_slice(&einstellungen).unwrap_or_default();
     let opt = Optionen {
@@ -57,12 +94,15 @@ pub extern "C" fn pp_pressen() -> u32 {
                     .collect()
             })
             .unwrap_or_default(),
+        quelle: e["quelle"].as_u64().and_then(|q| q.try_into().ok()),
         gruendlich: e["gruendlich"].as_bool().unwrap_or(false),
         aufraeumen: e["aufraeumen"].as_bool().unwrap_or(true),
     };
-    let ergebnis = pressen(&zip, &opt, |fertig, gesamt| {
-        // SAFETY: Die Funktion stellt die Webseite bereit, sie bekommt nur Zahlen.
-        unsafe { fortschritt(fertig as u32, gesamt as u32) }
+    let ergebnis = ORIGINALE.with_borrow(|originale| {
+        pressen(&zip, &opt, originale, |fertig, gesamt| {
+            // SAFETY: Die Funktion stellt die Webseite bereit, sie bekommt nur Zahlen.
+            unsafe { fortschritt(fertig as u32, gesamt as u32) }
+        })
     });
     ablegen(match ergebnis {
         Ok(e) => {
@@ -70,7 +110,7 @@ pub extern "C" fn pp_pressen() -> u32 {
             alle.extend(e.ausgaben.into_iter().map(|a| a.zip));
             alle
         }
-        Err(f) => vec![json!({"fehler": f}).to_string().into_bytes()],
+        Err(f) => return fehler(&f),
     })
 }
 
@@ -79,7 +119,8 @@ pub extern "C" fn pp_pressen() -> u32 {
 pub extern "C" fn pp_versionen() -> u32 {
     let liste: Vec<Value> = VERSIONEN
         .iter()
-        .map(|v| json!({"format": v.format, "label": v.label()}))
+        .enumerate()
+        .map(|(stufe, v)| json!({"stufe": stufe, "label": v.label()}))
         .collect();
     ablegen(vec![Value::from(liste).to_string().into_bytes()])
 }
